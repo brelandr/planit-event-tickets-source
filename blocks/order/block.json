@@ -1,0 +1,15 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "planit-event-tickets/order",
+	"title": "Ticket Order",
+	"category": "widgets",
+	"icon": "tickets-alt",
+	"description": "Shows a buyer their order and tickets when they open the link from their tickets email. Place it on one page of your site.",
+	"keywords": [ "tickets", "order", "receipt", "planit" ],
+	"textdomain": "planit-event-tickets",
+	"supports": {
+		"html": false,
+		"multiple": false
+	}
+}

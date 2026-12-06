@@ -1,0 +1,70 @@
+.twtk { margin: 1.5em 0; }
+.twtk * { box-sizing: border-box; }
+.twtk-heading { margin: 0 0 .5em; }
+.twtk-event-meta { margin: 0 0 1em; color: #50575e; }
+
+.twtk-errors { border-left: 4px solid #d63638; background: #fcf0f1; padding: .75em 1em; margin: 0 0 1em; }
+.twtk-errors ul { margin: 0; padding-left: 1.2em; }
+.twtk-notice { border-left: 4px solid #2271b1; background: #f0f6fc; padding: .75em 1em; margin: 0 0 1em; }
+
+.twtk-types { list-style: none; margin: 0 0 1em; padding: 0; }
+.twtk-type { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1em; padding: 1em 0; border-bottom: 1px solid #dcdcde; }
+.twtk-type-info { flex: 1 1 14em; min-width: 0; }
+.twtk-type-buy { display: flex; align-items: center; gap: .75em; }
+.twtk-type-desc p { margin: .25em 0 0; }
+.twtk-price { font-weight: 600; white-space: nowrap; }
+.twtk-qty { width: 4.5em; }
+.twtk-left { color: #b32d2e; font-size: .9em; }
+.twtk-state { color: #50575e; }
+.twtk-badge { display: inline-block; font-size: .75em; padding: .1em .5em; border-radius: 3px; background: #dcdcde; margin-left: .5em; }
+
+.twtk-form fieldset { border: 1px solid #dcdcde; padding: 1em; margin: 0 0 1em; }
+.twtk-form legend { font-weight: 600; padding: 0 .4em; }
+.twtk-form label { display: block; margin-bottom: .2em; }
+.twtk-form input[type="text"], .twtk-form input[type="email"], .twtk-form input[type="tel"] { width: 100%; max-width: 28em; }
+.twtk-attendee { margin-bottom: 1em; }
+.twtk-attendee-title { font-weight: 600; margin: 0 0 .4em; }
+.twtk-same { display: inline-block; font-weight: 400; margin-left: 1em; }
+
+.twtk-hp { position: absolute !important; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+
+.twtk-table { width: 100%; border-collapse: collapse; margin: 0 0 1em; }
+.twtk-table td, .twtk-table th { padding: .5em 0; border-bottom: 1px solid #dcdcde; text-align: left; }
+.twtk-table .twtk-amount { text-align: right; }
+
+.twtk-button { display: inline-block; padding: .6em 1.2em; border: 1px solid #2271b1; border-radius: 3px; background: #fff; color: #2271b1; cursor: pointer; font-size: 1em; }
+.twtk-pdf-link { text-decoration: none; margin-left: .5em; }
+.twtk-button-primary { background: #2271b1; color: #fff; }
+.twtk-button[disabled] { opacity: .6; cursor: default; }
+.twtk-back { margin-left: 1em; }
+.twtk-hold-note { color: #50575e; font-size: .9em; }
+.twtk-resend { margin-top: 1.5em; }
+
+.twtk-processing { padding: 1em; border: 1px dashed #8c8f94; }
+
+.twtk-tickets { display: grid; gap: 1em; grid-template-columns: repeat(auto-fill, minmax(18em, 1fr)); margin: 1em 0; }
+.twtk-ticket { display: flex; justify-content: space-between; align-items: center; gap: 1em; border: 1px solid #1d2327; border-radius: 6px; padding: 1em; background: #fff; color: #1d2327; page-break-inside: avoid; }
+.twtk-ticket-type { font-size: .9em; color: #50575e; }
+.twtk-ticket-name { font-weight: 600; font-size: 1.1em; }
+.twtk-ticket-code { font-family: monospace; letter-spacing: 1px; margin-top: .3em; }
+.twtk-ticket-void { color: #b32d2e; font-weight: 600; }
+.twtk-ticket-qr { flex: 0 0 8em; width: 8em; height: 8em; }
+.twtk-ticket-qr svg { width: 100%; height: 100%; display: block; }
+.twtk-ticket-void .twtk-ticket-qr { opacity: .3; }
+
+.screen-reader-text { border: 0; clip: rect(1px, 1px, 1px, 1px); clip-path: inset(50%); height: 1px; margin: -1px; overflow: hidden; padding: 0; position: absolute; width: 1px; word-wrap: normal; }
+
+@media print {
+	.twtk-actions, .twtk-resend, .twtk-back { display: none !important; }
+	.twtk-ticket { border-color: #000; }
+}
+
+.twtk-default-submit { position: absolute !important; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.twtk-promo { margin-top: 1em; display: flex; flex-wrap: wrap; align-items: center; gap: .5em; }
+.twtk-promo label { flex: 0 0 100%; font-weight: 600; }
+.twtk-promo input[type="text"] { flex: 1 1 10em; max-width: 16em; text-transform: uppercase; }
+.twtk-promo-error { flex: 0 0 100%; margin: 0; color: #b32d2e; }
+.twtk-promo-ok { flex: 0 0 100%; margin: 0; color: #1a7f37; }
+.twtk-apply { margin-top: 1.5em; }
+.twtk-apply summary { cursor: pointer; font-weight: 600; }
+.twtk-apply-form textarea { width: 100%; }

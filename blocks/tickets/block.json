@@ -1,0 +1,23 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "planit-event-tickets/tickets",
+	"title": "Event Tickets",
+	"category": "widgets",
+	"icon": "tickets-alt",
+	"description": "Shows the ticket selection and checkout form for a PlanIt event.",
+	"keywords": [ "tickets", "event", "register", "planit" ],
+	"textdomain": "planit-event-tickets",
+	"attributes": {
+		"eventId": {
+			"type": "integer",
+			"default": 0
+		}
+	},
+	"usesContext": [ "postId" ],
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ]
+	},
+	"editorScript": "file:./editor.js"
+}

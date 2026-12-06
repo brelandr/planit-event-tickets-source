@@ -1,0 +1,35 @@
+.twtk-admin .twtk-picker { margin: 1em 0; }
+.twtk-admin .twtk-detail th { width: 12em; text-align: left; }
+.twtk-admin .twtk-when { white-space: nowrap; width: 14em; }
+.twtk-admin .twtk-actions-form { max-width: 40em; }
+.twtk-admin .form-table label { margin-right: 1em; }
+.twtk-status { display: inline-block; padding: 1px 8px; border-radius: 3px; background: #dcdcde; }
+.twtk-status-paid { background: #d1e7dd; }
+.twtk-status-pending { background: #fff3cd; }
+.twtk-status-failed, .twtk-status-disputed, .twtk-status-expired { background: #f8d7da; }
+
+/* Door check-in */
+.twtk-checkin .twtk-ci-pick { margin: 1em 0; display: flex; gap: .5em; align-items: center; flex-wrap: wrap; }
+.twtk-checkin .twtk-ci-summary { font-size: 1.1em; font-weight: 600; }
+.twtk-checkin .twtk-ci-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5em; margin: 1em 0; }
+.twtk-checkin .twtk-ci-video { width: 100%; max-width: 480px; border-radius: 6px; background: #000; }
+.twtk-checkin .twtk-ci-result { min-height: 0; margin: 1em 0; border-radius: 6px; }
+.twtk-checkin .twtk-ci-result:not(:empty) { padding: 1em 1.25em; border: 4px solid currentColor; }
+.twtk-checkin .twtk-ci-result p { margin: .2em 0; }
+.twtk-checkin .twtk-ci-label { font-size: 2em; font-weight: 800; letter-spacing: .04em; }
+.twtk-checkin .twtk-ci-name { font-size: 1.4em; font-weight: 600; }
+.twtk-checkin .twtk-ci-ok { background: #e6f4ea; color: #0b5d1e; }
+.twtk-checkin .twtk-ci-duplicate { background: #fff8e1; color: #6b4a00; }
+.twtk-checkin .twtk-ci-limit,
+.twtk-checkin .twtk-ci-void,
+.twtk-checkin .twtk-ci-wrong_event,
+.twtk-checkin .twtk-ci-invalid,
+.twtk-checkin .twtk-ci-error { background: #fdecea; color: #8a1c14; }
+.twtk-checkin .twtk-ci-door { margin: .6em 0 0; display: grid; grid-template-columns: max-content 1fr; gap: .15em .8em; color: #1d2327; }
+.twtk-checkin .twtk-ci-door dt { font-weight: 600; }
+.twtk-checkin .twtk-ci-door dd { margin: 0; }
+.twtk-checkin .twtk-ci-results { margin: 0; padding: 0; list-style: none; }
+.twtk-checkin .twtk-ci-row { padding: .6em 0; border-bottom: 1px solid #dcdcde; display: flex; flex-wrap: wrap; gap: .5em; align-items: center; }
+.twtk-checkin .twtk-ci-meta { color: #50575e; }
+.twtk-checkin .twtk-ci-reason { max-width: 14em; }
+@media (prefers-reduced-motion: no-preference) { .twtk-checkin .twtk-ci-result:not(:empty) { transition: background-color .15s; } }

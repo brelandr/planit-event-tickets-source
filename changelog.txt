@@ -1,0 +1,49 @@
+== Changelog (earlier releases) ==
+
+= 0.7.0 =
+* Add: Blocks "Event Tickets" and "Ticket Order", equivalent to the shortcodes. Automatic placement steps aside when the block is used. Filter twtk_block_event_id.
+* Fix: Activating the plugin could stop with a fatal error.
+
+= 0.6.0 =
+* Add: PayPal as a payment method (Orders v2), chosen under Ticket Settings. Same holds, capacity rules and emails as Stripe.
+* Add: PayPal webhook with signature verification by PayPal, idempotent processing, and capture on approval if the buyer never returns.
+* Add: Refunds go to PayPal with a stable request ID; refunds made in the PayPal dashboard and disputes are reconciled like Stripe's.
+* Add: Automatic refund of a PayPal payment that arrives after the hold expired with no seats left.
+* Add: Filter twtk_paypal_pre_request for tests and custom handling.
+* Modified: Webhook ID setting (twtk_paypal_webhook_id, or the TWTK_PAYPAL_WEBHOOK_ID constant). A site uses one gateway at a time.
+
+= 0.5.0 =
+* Add: Event-wide capacity: one total limit shared by all ticket types of an event, enforced atomically.
+* Add: Event recipes: describe an event, ticket types, questions and waivers in JSON, then validate, apply (safe to repeat), export or duplicate with shifted dates.
+* Add: Five starter templates and Events > Event Templates screen; WP-CLI `wp planit-tickets recipe`.
+* Add: Unified door scanning through PlanIt Event Manager Premium (scan results for ticket QR codes).
+* Add: Per-event email intro and organiser notification list.
+* Add: Hooks twtk_recipe_before_apply, twtk_recipe_applied, twtk_recipe_templates; hook guide in docs/HOOKS.md.
+* Modified: Database schema version 4 (event capacity table).
+
+= 0.3.0 =
+* Add: Refunds (full, partial, per-ticket cancel) with idempotent Stripe calls, atomic amount reservation, optional seat release and buyer refund email.
+* Add: Refund policy text per event and in settings, shown at checkout, receipts and refund emails.
+* Add: Stripe dashboard refunds reconciled automatically; partial dashboard refunds wait in a "Needs review" list for an admin to pick tickets.
+* Add: Dispute handling: disputed tickets do not scan; restored when won, voided when lost.
+* Add: Automatic full refund for a payment that arrives after the hold expired with no seats left.
+* Add: Reminder emails, email retry, CSV exports, printable roster and reports.
+* Add: Privacy export, erase and policy text; optional retention.
+* Add: Hooks twtk_order_refunded, twtk_ticket_voided, twtk_order_disputed, twtk_order_dispute_won, twtk_order_dispute_lost, twtk_pre_gateway_refund, twtk_send_reminder, twtk_export_started.
+* Modified: Database schema version 3 (refunds table, reminder time).
+
+= 0.2.0 =
+* Add: Question sets (13 field types, per ticket or per order, conditional questions) assignable to ticket types.
+* Add: Versioned waivers with stored acceptances; assignable to ticket types or as an event default.
+* Add: Door check-in screen with camera QR scanning, manual search, duplicate protection, undo, and an append-only check-in log.
+* Add: Attendees list with filters and a ticket-level view of answers.
+* Add: REST routes for check-in, search, summary and undo (planit-tickets/v1).
+* Modified: Checkout details step now renders questions and waivers; database schema version 2.
+
+= 0.1.0 =
+* Add: Ticket types and add-ons with capacity, per-order limits, sale windows and early-bird pricing.
+* Add: Atomic capacity holds, order state machine and automatic release of unpaid holds.
+* Add: Stripe Checkout with signed, idempotent webhooks and late-payment handling.
+* Add: Free ticket orders.
+* Add: QR code tickets, buyer and attendee emails, printable ticket page, resend by email.
+* Add: Orders list, order timeline and notes, ticket types screen, settings and licence screen.
