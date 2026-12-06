@@ -1,6 +1,6 @@
 # PlanIt Event Tickets (source)
 
-Public source for the **PlanIt Event Tickets** WordPress plugin 0.7.1, a ticketing companion for
+Public source for the **PlanIt Event Tickets** WordPress plugin 0.8.0, a ticketing companion for
 [PlanIt Event Manager](https://wordpress.org/plugins/planit-event-manager/).
 
 This repository exists so the plugin's complete, human-readable source is available. It is refreshed for each release.

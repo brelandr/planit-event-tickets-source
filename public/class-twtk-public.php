@@ -162,7 +162,7 @@ class TWTK_Public {
 		// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- See above.
 		$key = preg_replace( '/[^a-f0-9]/', '', strtolower( sanitize_text_field( wp_unslash( $_GET['twtk_application'] ) ) ) );
 		$app = TWTK_Applications::get_by_key( (string) $key );
-		if ( ! $app || (int) $app['event_id'] !== (int) get_queried_object_id() ) {
+		if ( ! $app || (int) get_queried_object_id() !== (int) $app['event_id'] ) {
 			self::$state['application_notice'] = __( 'That application link is not valid.', 'planit-event-tickets' );
 			return;
 		}

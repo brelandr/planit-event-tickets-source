@@ -5,6 +5,8 @@
  * @package PlanIt_Event_Tickets
  */
 
+// phpcs:disable WordPress.DB.DirectDatabaseQuery, WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- Plugin-owned custom tables; names from $wpdb->prefix, values prepared.
+
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
@@ -364,7 +366,8 @@ class TWTK_Gateway_Square {
 		}
 		$host = strtolower( (string) $parts['host'] );
 		foreach ( array( 'square.link', 'square.site', 'squareup.com', 'squareupsandbox.com' ) as $domain ) {
-			if ( $domain === $host || '.' . $domain === substr( $host, -( strlen( $domain ) + 1 ) ) ) {
+			$suffix = '.' . $domain;
+			if ( $domain === $host || substr( $host, -strlen( $suffix ) ) === $suffix ) {
 				return true;
 			}
 		}
@@ -689,7 +692,7 @@ class TWTK_Gateway_Square {
 			return 'not_ticket';
 		}
 		$location = isset( $payment['location_id'] ) ? (string) $payment['location_id'] : '';
-		if ( '' !== $location && $location !== TWTK_Settings::square_location( self::mode() ) ) {
+		if ( '' !== $location && TWTK_Settings::square_location( self::mode() ) !== $location ) {
 			return 'not_ticket';
 		}
 		return self::settle_payment( $order, $payment );

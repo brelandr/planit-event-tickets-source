@@ -3,7 +3,7 @@
  * Plugin Name: PlanIt Event Tickets
  * Plugin URI: https://landtechwebdesigns.com
  * Description: Sell tickets for PlanIt events: ticket types, capacity holds, Stripe checkout, QR tickets and orders. Companion to PlanIt Event Manager.
- * Version: 0.7.1
+ * Version: 0.8.0
  * Requires at least: 6.5
  * Requires PHP: 8.1
  * Requires Plugins: planit-event-manager
@@ -21,7 +21,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'TWTK_VERSION', '0.7.1' );
+define( 'TWTK_VERSION', '0.8.0' );
 define( 'TWTK_DB_VERSION', '5' );
 define( 'TWTK_PLUGIN_FILE', __FILE__ );
 define( 'TWTK_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );

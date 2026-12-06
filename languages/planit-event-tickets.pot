@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: PlanIt Event Tickets 0.7.1\n"
+"Project-Id-Version: PlanIt Event Tickets 0.8.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/planit-event-tickets\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-05T22:57:56+00:00\n"
+"POT-Creation-Date: 2026-12-06T03:54:21+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: planit-event-tickets\n"
@@ -17,7 +17,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: planit-event-tickets.php
 #: includes/class-twtk-privacy.php:45
-#: includes/class-twtk-privacy.php:59
+#: includes/class-twtk-privacy.php:63
 msgid "PlanIt Event Tickets"
 msgstr ""
 
@@ -37,7 +37,229 @@ msgstr ""
 msgid "Land Tech Web Designs, Corp"
 msgstr ""
 
+#: admin/class-twtk-admin-applications.php:68
+msgid "Waiting for review"
+msgstr ""
+
+#: admin/class-twtk-admin-applications.php:69
+msgid "Approved, waiting for payment"
+msgstr ""
+
+#: admin/class-twtk-admin-applications.php:70
+msgid "Declined"
+msgstr ""
+
+#: admin/class-twtk-admin-applications.php:71
+msgid "Approval expired"
+msgstr ""
+
+#: admin/class-twtk-admin-applications.php:72
+msgid "Paying now"
+msgstr ""
+
+#: admin/class-twtk-admin-applications.php:73
+#: admin/class-twtk-admin-orders-table.php:38
+#: admin/class-twtk-admin-orders.php:214
+msgid "Paid"
+msgstr ""
+
+#: admin/class-twtk-admin-applications.php:74
+msgid "Payment not completed"
+msgstr ""
+
+#: admin/class-twtk-admin-applications.php:86
+#: admin/class-twtk-admin-orders.php:68
+#: admin/class-twtk-admin-orders.php:99
+#: admin/class-twtk-admin-promos.php:70
+#: admin/class-twtk-admin-promos.php:111
+#: admin/class-twtk-admin-questions.php:95
+#: admin/class-twtk-admin-recipes.php:70
+#: admin/class-twtk-admin-recipes.php:116
+#: admin/class-twtk-admin-refunds.php:35
+#: admin/class-twtk-admin-refunds.php:122
+#: admin/class-twtk-admin-reports.php:116
+#: admin/class-twtk-admin-settings.php:33
+#: admin/class-twtk-admin-types.php:53
+#: admin/class-twtk-admin-waivers.php:81
+#: admin/class-twtk-admin.php:483
+msgid "Security check failed."
+msgstr ""
+
+#: admin/class-twtk-admin-applications.php:97
+msgid "Choose approve or decline."
+msgstr ""
+
+#: admin/class-twtk-admin-applications.php:120
+#: admin/class-twtk-admin-attendees.php:97
+#: admin/class-twtk-admin-checkin.php:134
+#: admin/class-twtk-admin-orders.php:134
+#: admin/class-twtk-admin-promos.php:125
+#: admin/class-twtk-admin-questions.php:152
+#: admin/class-twtk-admin-reports.php:235
+#: admin/class-twtk-admin-settings.php:136
+#: admin/class-twtk-admin-types.php:133
+#: admin/class-twtk-admin-waivers.php:121
+msgid "You are not allowed to access this page."
+msgstr ""
+
+#: admin/class-twtk-admin-applications.php:153
+#: admin/class-twtk-admin-settings.php:381
+#: admin/class-twtk-admin.php:105
+msgid "Applications"
+msgstr ""
+
+#: admin/class-twtk-admin-applications.php:155
+msgid "Applications for ticket types that need approval. Approving holds the spaces and emails the applicant a private payment link."
+msgstr ""
+
+#: admin/class-twtk-admin-applications.php:157
+#: admin/class-twtk-admin-orders-table.php:115
+msgid "All"
+msgstr ""
+
+#: admin/class-twtk-admin-applications.php:164
+#: admin/class-twtk-admin-applications.php:228
+msgid "Received"
+msgstr ""
+
+#: admin/class-twtk-admin-applications.php:165
+#: admin/class-twtk-admin-applications.php:223
+#: includes/class-twtk-applications.php:542
+msgid "Applicant"
+msgstr ""
+
+#: admin/class-twtk-admin-applications.php:166
+#: admin/class-twtk-admin-applications.php:221
+#: admin/class-twtk-admin-attendees.php:113
+#: admin/class-twtk-admin-checkin.php:145
+#: admin/class-twtk-admin-orders-table.php:57
+#: admin/class-twtk-admin-orders.php:207
+#: admin/class-twtk-admin-promos.php:163
+#: admin/class-twtk-admin-promos.php:269
+#: admin/class-twtk-admin-reports.php:248
+#: admin/class-twtk-admin-reports.php:284
+#: admin/class-twtk-admin-types.php:165
+#: includes/class-twtk-events.php:52
+#: includes/class-twtk-privacy.php:154
+#: includes/class-twtk-privacy.php:321
+#: blocks/tickets/editor.js:51
+msgid "Event"
+msgstr ""
+
+#: admin/class-twtk-admin-applications.php:167
+#: admin/class-twtk-admin-applications.php:222
+msgid "Wants"
+msgstr ""
+
+#: admin/class-twtk-admin-applications.php:168
+#: admin/class-twtk-admin-applications.php:220
+#: admin/class-twtk-admin-attendees-table.php:78
+#: admin/class-twtk-admin-orders-table.php:58
+#: admin/class-twtk-admin-orders.php:206
+#: admin/class-twtk-admin-orders.php:262
+#: admin/class-twtk-admin-promos.php:166
+#: admin/class-twtk-admin-promos.php:306
+#: admin/class-twtk-admin-refunds.php:193
+#: admin/class-twtk-admin-reports.php:437
+#: admin/class-twtk-admin-types.php:194
+#: admin/class-twtk-admin-types.php:351
+#: includes/class-twtk-privacy.php:158
+#: includes/class-twtk-privacy.php:349
+msgid "Status"
+msgstr ""
+
+#: admin/class-twtk-admin-applications.php:169
+#: admin/class-twtk-admin-checkin.php:207
+#: admin/class-twtk-admin-orders.php:282
+#: admin/class-twtk-admin-promos.php:167
+#: admin/class-twtk-admin-questions.php:183
+#: admin/class-twtk-admin-types.php:195
+#: admin/class-twtk-admin-waivers.php:151
+msgid "Actions"
+msgstr ""
+
+#: admin/class-twtk-admin-applications.php:173
+msgid "No applications."
+msgstr ""
+
+#: admin/class-twtk-admin-applications.php:186
+msgid "Review"
+msgstr ""
+
+#: admin/class-twtk-admin-applications.php:203
+#: includes/class-twtk-applications.php:262
+#: includes/class-twtk-applications.php:323
+msgid "That application was not found."
+msgstr ""
+
+#. translators: %d: application number
+#: admin/class-twtk-admin-applications.php:214
+#, php-format
+msgid "Application #%d"
+msgstr ""
+
+#: admin/class-twtk-admin-applications.php:217
+msgid "Back to applications"
+msgstr ""
+
+#: admin/class-twtk-admin-applications.php:225
+#: includes/class-twtk-applications.php:543
+#: includes/class-twtk-privacy.php:341
+msgid "Organisation"
+msgstr ""
+
+#: admin/class-twtk-admin-applications.php:227
+#: includes/class-twtk-applications.php:544
+#: includes/class-twtk-privacy.php:345
+msgid "Message"
+msgstr ""
+
+#: admin/class-twtk-admin-applications.php:230
+msgid "Spaces held until"
+msgstr ""
+
+#: admin/class-twtk-admin-applications.php:231
+msgid "Payment link"
+msgstr ""
+
+#: admin/class-twtk-admin-applications.php:234
+#: admin/class-twtk-admin-attendees-table.php:80
+#: admin/class-twtk-admin-orders-table.php:56
+#: includes/class-twtk-pdf.php:213
+#: includes/class-twtk-privacy.php:150
+msgid "Order"
+msgstr ""
+
+#: admin/class-twtk-admin-applications.php:237
+msgid "Your note"
+msgstr ""
+
+#: admin/class-twtk-admin-applications.php:243
+msgid "Decision"
+msgstr ""
+
+#: admin/class-twtk-admin-applications.php:249
+msgid "Note to the applicant (optional, included in the email)"
+msgstr ""
+
+#: admin/class-twtk-admin-applications.php:254
+msgid "Approve this application? The spaces are held and the applicant is emailed a payment link."
+msgstr ""
+
+#: admin/class-twtk-admin-applications.php:254
+msgid "Approve and email payment link"
+msgstr ""
+
+#: admin/class-twtk-admin-applications.php:257
+msgid "Decline this application and email the applicant?"
+msgstr ""
+
+#: admin/class-twtk-admin-applications.php:257
+msgid "Decline"
+msgstr ""
+
 #: admin/class-twtk-admin-attendees-table.php:61
+#: admin/class-twtk-admin-promos.php:165
 msgid "Valid"
 msgstr ""
 
@@ -59,45 +281,31 @@ msgstr ""
 
 #: admin/class-twtk-admin-attendees-table.php:75
 #: admin/class-twtk-admin-checkin.php:202
-#: admin/class-twtk-admin-orders.php:252
+#: admin/class-twtk-admin-orders.php:262
 #: includes/class-twtk-builder.php:221
+#: includes/class-twtk-pdf.php:212
 msgid "Attendee"
 msgstr ""
 
 #: admin/class-twtk-admin-attendees-table.php:76
-#: admin/class-twtk-admin-orders.php:361
+#: admin/class-twtk-admin-orders.php:371
 #: admin/class-twtk-admin-reports.php:174
 #: admin/class-twtk-admin-types.php:205
+#: includes/class-twtk-pdf.php:211
 msgid "Ticket"
 msgstr ""
 
 #: admin/class-twtk-admin-attendees-table.php:77
-#: admin/class-twtk-admin-orders.php:252
+#: admin/class-twtk-admin-orders.php:262
+#: admin/class-twtk-admin-promos.php:161
+#: admin/class-twtk-admin-promos.php:242
 #: admin/class-twtk-admin-reports.php:175
 msgid "Code"
 msgstr ""
 
-#: admin/class-twtk-admin-attendees-table.php:78
-#: admin/class-twtk-admin-orders-table.php:58
-#: admin/class-twtk-admin-orders.php:203
-#: admin/class-twtk-admin-orders.php:252
-#: admin/class-twtk-admin-refunds.php:193
-#: admin/class-twtk-admin-reports.php:437
-#: admin/class-twtk-admin-types.php:194
-#: admin/class-twtk-admin-types.php:350
-#: includes/class-twtk-privacy.php:148
-msgid "Status"
-msgstr ""
-
 #: admin/class-twtk-admin-attendees-table.php:79
-#: admin/class-twtk-admin-orders.php:252
+#: admin/class-twtk-admin-orders.php:262
 msgid "Check-ins"
-msgstr ""
-
-#: admin/class-twtk-admin-attendees-table.php:80
-#: admin/class-twtk-admin-orders-table.php:56
-#: includes/class-twtk-privacy.php:140
-msgid "Order"
 msgstr ""
 
 #: admin/class-twtk-admin-attendees-table.php:81
@@ -143,11 +351,11 @@ msgstr ""
 msgid "Filter"
 msgstr ""
 
-#: admin/class-twtk-admin-attendees-table.php:305
+#: admin/class-twtk-admin-attendees-table.php:302
 msgid "Reason for checking this person in by hand (optional):"
 msgstr ""
 
-#: admin/class-twtk-admin-attendees-table.php:305
+#: admin/class-twtk-admin-attendees-table.php:302
 #: admin/class-twtk-admin-checkin.php:101
 msgid "Check in"
 msgstr ""
@@ -160,34 +368,10 @@ msgstr ""
 msgid "Manual check-in from the attendees list"
 msgstr ""
 
-#: admin/class-twtk-admin-attendees.php:97
-#: admin/class-twtk-admin-checkin.php:134
-#: admin/class-twtk-admin-orders.php:131
-#: admin/class-twtk-admin-questions.php:152
-#: admin/class-twtk-admin-reports.php:235
-#: admin/class-twtk-admin-settings.php:62
-#: admin/class-twtk-admin-types.php:133
-#: admin/class-twtk-admin-waivers.php:121
-msgid "You are not allowed to access this page."
-msgstr ""
-
 #: admin/class-twtk-admin-attendees.php:109
-#: admin/class-twtk-admin.php:95
-#: admin/class-twtk-admin.php:96
+#: admin/class-twtk-admin.php:120
+#: admin/class-twtk-admin.php:121
 msgid "Attendees"
-msgstr ""
-
-#: admin/class-twtk-admin-attendees.php:113
-#: admin/class-twtk-admin-checkin.php:145
-#: admin/class-twtk-admin-orders-table.php:57
-#: admin/class-twtk-admin-orders.php:204
-#: admin/class-twtk-admin-reports.php:248
-#: admin/class-twtk-admin-reports.php:284
-#: admin/class-twtk-admin-types.php:165
-#: includes/class-twtk-events.php:52
-#: includes/class-twtk-privacy.php:144
-#: blocks/tickets/editor.js:51
-msgid "Event"
 msgstr ""
 
 #: admin/class-twtk-admin-attendees.php:115
@@ -352,21 +536,8 @@ msgstr ""
 msgid "Note"
 msgstr ""
 
-#: admin/class-twtk-admin-checkin.php:207
-#: admin/class-twtk-admin-orders.php:272
-#: admin/class-twtk-admin-questions.php:183
-#: admin/class-twtk-admin-types.php:195
-#: admin/class-twtk-admin-waivers.php:151
-msgid "Actions"
-msgstr ""
-
 #: admin/class-twtk-admin-orders-table.php:37
 msgid "Pending"
-msgstr ""
-
-#: admin/class-twtk-admin-orders-table.php:38
-#: admin/class-twtk-admin-orders.php:208
-msgid "Paid"
 msgstr ""
 
 #: admin/class-twtk-admin-orders-table.php:39
@@ -391,33 +562,29 @@ msgid "Disputed"
 msgstr ""
 
 #: admin/class-twtk-admin-orders-table.php:59
-#: admin/class-twtk-admin-orders.php:206
-#: includes/class-twtk-email.php:209
-#: includes/class-twtk-email.php:327
-#: includes/class-twtk-privacy.php:152
-#: templates/checkout.php:84
-#: templates/email-tickets.php:63
-#: templates/order-view.php:89
+#: admin/class-twtk-admin-orders.php:212
+#: includes/class-twtk-email.php:221
+#: includes/class-twtk-email.php:346
+#: includes/class-twtk-privacy.php:162
+#: templates/checkout.php:130
+#: templates/email-tickets.php:74
+#: templates/order-view.php:100
 msgid "Total"
 msgstr ""
 
 #: admin/class-twtk-admin-orders-table.php:60
-#: includes/class-twtk-privacy.php:156
+#: includes/class-twtk-privacy.php:166
 #: includes/class-twtk-questions.php:42
 msgid "Date"
 msgstr ""
 
 #: admin/class-twtk-admin-orders-table.php:84
-#: admin/class-twtk-admin-orders.php:278
+#: admin/class-twtk-admin-orders.php:288
 msgid "Resend tickets email"
 msgstr ""
 
 #: admin/class-twtk-admin-orders-table.php:85
 msgid "Release pending holds"
-msgstr ""
-
-#: admin/class-twtk-admin-orders-table.php:115
-msgid "All"
 msgstr ""
 
 #: admin/class-twtk-admin-orders-table.php:125
@@ -433,183 +600,303 @@ msgid "Filter by event"
 msgstr ""
 
 #: admin/class-twtk-admin-orders-table.php:295
+#: admin/class-twtk-admin-promos.php:181
+#: admin/class-twtk-admin-promos.php:272
 msgid "All events"
 msgstr ""
 
 #. translators: %d: number of orders processed
-#: admin/class-twtk-admin-orders.php:84
+#: admin/class-twtk-admin-orders.php:87
 #, php-format
 msgid "%d order processed."
 msgid_plural "%d orders processed."
 msgstr[0] ""
 msgstr[1] ""
 
-#: admin/class-twtk-admin-orders.php:96
-#: admin/class-twtk-admin-questions.php:95
-#: admin/class-twtk-admin-recipes.php:70
-#: admin/class-twtk-admin-recipes.php:116
-#: admin/class-twtk-admin-refunds.php:35
-#: admin/class-twtk-admin-refunds.php:122
-#: admin/class-twtk-admin-reports.php:116
-#: admin/class-twtk-admin-settings.php:33
-#: admin/class-twtk-admin-types.php:53
-#: admin/class-twtk-admin-waivers.php:81
-#: admin/class-twtk-admin.php:452
-msgid "Security check failed."
-msgstr ""
-
-#: admin/class-twtk-admin-orders.php:102
+#: admin/class-twtk-admin-orders.php:105
 #: admin/class-twtk-admin-refunds.php:41
-#: includes/class-twtk-refunds.php:163
+#: includes/class-twtk-refunds.php:173
 msgid "Order not found."
 msgstr ""
 
-#: admin/class-twtk-admin-orders.php:155
-#: admin/class-twtk-admin.php:79
-#: admin/class-twtk-admin.php:80
+#: admin/class-twtk-admin-orders.php:158
+#: admin/class-twtk-admin.php:81
+#: admin/class-twtk-admin.php:82
 msgid "Ticket Orders"
 msgstr ""
 
-#: admin/class-twtk-admin-orders.php:162
+#: admin/class-twtk-admin-orders.php:165
 msgid "Search orders"
 msgstr ""
 
-#: admin/class-twtk-admin-orders.php:178
+#: admin/class-twtk-admin-orders.php:181
 msgid "Order not found"
 msgstr ""
 
-#: admin/class-twtk-admin-orders.php:179
-#: admin/class-twtk-admin-orders.php:199
+#: admin/class-twtk-admin-orders.php:182
+#: admin/class-twtk-admin-orders.php:202
 msgid "Back to orders"
 msgstr ""
 
 #. translators: %d: order number
-#: admin/class-twtk-admin-orders.php:196
-#: includes/class-twtk-email.php:197
+#: admin/class-twtk-admin-orders.php:199
+#: includes/class-twtk-email.php:206
 #: templates/email-tickets.php:52
 #, php-format
 msgid "Order #%d"
 msgstr ""
 
-#: admin/class-twtk-admin-orders.php:205
-#: includes/class-twtk-email.php:323
+#: admin/class-twtk-admin-orders.php:208
+#: includes/class-twtk-email.php:339
 msgid "Buyer"
 msgstr ""
 
-#: admin/class-twtk-admin-orders.php:207
+#: admin/class-twtk-admin-orders.php:213
 msgid "Created"
 msgstr ""
 
-#: admin/class-twtk-admin-orders.php:213
+#: admin/class-twtk-admin-orders.php:219
 msgid "PayPal order"
 msgstr ""
 
-#: admin/class-twtk-admin-orders.php:215
+#: admin/class-twtk-admin-orders.php:221
+msgid "Square link and order"
+msgstr ""
+
+#: admin/class-twtk-admin-orders.php:223
 msgid "Stripe session"
 msgstr ""
 
-#: admin/class-twtk-admin-orders.php:224
+#: admin/class-twtk-admin-orders.php:232
 msgid "PayPal capture"
 msgstr ""
 
-#: admin/class-twtk-admin-orders.php:226
+#: admin/class-twtk-admin-orders.php:234
+msgid "Square payment"
+msgstr ""
+
+#: admin/class-twtk-admin-orders.php:236
 msgid "Stripe payment"
 msgstr ""
 
-#: admin/class-twtk-admin-orders.php:231
+#: admin/class-twtk-admin-orders.php:241
 msgid "Buyer link"
 msgstr ""
 
-#: admin/class-twtk-admin-orders.php:231
+#: admin/class-twtk-admin-orders.php:241
 msgid "Open ticket page"
 msgstr ""
 
-#: admin/class-twtk-admin-orders.php:235
+#: admin/class-twtk-admin-orders.php:245
 msgid "Items"
 msgstr ""
 
-#: admin/class-twtk-admin-orders.php:237
+#: admin/class-twtk-admin-orders.php:247
 msgid "Item"
 msgstr ""
 
-#: admin/class-twtk-admin-orders.php:237
+#: admin/class-twtk-admin-orders.php:247
 msgid "Qty"
 msgstr ""
 
-#: admin/class-twtk-admin-orders.php:237
+#: admin/class-twtk-admin-orders.php:247
 #: admin/class-twtk-admin-recipes.php:258
 msgid "Unit"
 msgstr ""
 
-#: admin/class-twtk-admin-orders.php:237
+#: admin/class-twtk-admin-orders.php:247
 msgid "Line total"
 msgstr ""
 
-#: admin/class-twtk-admin-orders.php:250
+#: admin/class-twtk-admin-orders.php:260
 #: admin/class-twtk-admin-refunds.php:193
 #: admin/class-twtk-admin-refunds.php:271
 #: admin/class-twtk-admin-reports.php:476
-#: admin/class-twtk-admin.php:283
-#: templates/checkout.php:32
+#: admin/class-twtk-admin.php:314
+#: templates/checkout.php:35
 #: blocks/tickets/editor.js:76
 msgid "Tickets"
 msgstr ""
 
-#: admin/class-twtk-admin-orders.php:255
+#: admin/class-twtk-admin-orders.php:265
 msgid "No tickets."
 msgstr ""
 
-#: admin/class-twtk-admin-orders.php:281
+#: admin/class-twtk-admin-orders.php:291
 msgid "Release hold"
 msgstr ""
 
-#: admin/class-twtk-admin-orders.php:284
+#: admin/class-twtk-admin-orders.php:294
 msgid "Add a note"
 msgstr ""
 
-#: admin/class-twtk-admin-orders.php:285
+#: admin/class-twtk-admin-orders.php:295
 msgid "Add a private note..."
 msgstr ""
 
-#: admin/class-twtk-admin-orders.php:287
+#: admin/class-twtk-admin-orders.php:297
 msgid "Add note"
 msgstr ""
 
-#: admin/class-twtk-admin-orders.php:290
+#: admin/class-twtk-admin-orders.php:300
 msgid "Timeline"
 msgstr ""
 
-#: admin/class-twtk-admin-orders.php:294
+#: admin/class-twtk-admin-orders.php:304
 msgid "Nothing yet."
 msgstr ""
 
-#: admin/class-twtk-admin-orders.php:331
+#: admin/class-twtk-admin-orders.php:341
 msgid "Attendee answers"
 msgstr ""
 
-#: admin/class-twtk-admin-orders.php:343
+#: admin/class-twtk-admin-orders.php:353
 msgid "Order answers"
 msgstr ""
 
-#: admin/class-twtk-admin-orders.php:360
+#: admin/class-twtk-admin-orders.php:370
 msgid "Waivers accepted"
 msgstr ""
 
-#: admin/class-twtk-admin-orders.php:361
-#: admin/class-twtk-admin-types.php:387
+#: admin/class-twtk-admin-orders.php:371
+#: admin/class-twtk-admin-types.php:396
 msgid "Waiver"
 msgstr ""
 
-#: admin/class-twtk-admin-orders.php:361
+#: admin/class-twtk-admin-orders.php:371
 msgid "Signed name"
 msgstr ""
 
-#: admin/class-twtk-admin-orders.php:361
+#: admin/class-twtk-admin-orders.php:371
 msgid "Accepted"
 msgstr ""
 
-#: admin/class-twtk-admin-orders.php:363
+#: admin/class-twtk-admin-orders.php:373
 msgid "Whole order"
+msgstr ""
+
+#: admin/class-twtk-admin-promos.php:156
+msgid "Promo codes"
+msgstr ""
+
+#: admin/class-twtk-admin-promos.php:157
+#: admin/class-twtk-admin-questions.php:174
+#: admin/class-twtk-admin-waivers.php:142
+msgid "Add new"
+msgstr ""
+
+#: admin/class-twtk-admin-promos.php:162
+#: admin/class-twtk-admin-promos.php:249
+#: includes/class-twtk-adjustments.php:251
+msgid "Discount"
+msgstr ""
+
+#: admin/class-twtk-admin-promos.php:164
+msgid "Used"
+msgstr ""
+
+#: admin/class-twtk-admin-promos.php:171
+msgid "No promo codes yet."
+msgstr ""
+
+#: admin/class-twtk-admin-promos.php:188
+msgid "Always"
+msgstr ""
+
+#: admin/class-twtk-admin-promos.php:189
+#: admin/class-twtk-admin-promos.php:309
+msgid "Active"
+msgstr ""
+
+#: admin/class-twtk-admin-promos.php:189
+#: admin/class-twtk-admin-promos.php:310
+msgid "Disabled"
+msgstr ""
+
+#: admin/class-twtk-admin-promos.php:190
+#: admin/class-twtk-admin-questions.php:197
+#: admin/class-twtk-admin-types.php:227
+#: admin/class-twtk-admin-waivers.php:164
+msgid "Edit"
+msgstr ""
+
+#: admin/class-twtk-admin-promos.php:207
+msgid "That promo code was not found."
+msgstr ""
+
+#: admin/class-twtk-admin-promos.php:234
+msgid "Edit promo code"
+msgstr ""
+
+#: admin/class-twtk-admin-promos.php:234
+#: admin/class-twtk-admin-promos.php:315
+msgid "Add promo code"
+msgstr ""
+
+#: admin/class-twtk-admin-promos.php:235
+msgid "Back to promo codes"
+msgstr ""
+
+#: admin/class-twtk-admin-promos.php:245
+msgid "Letters, numbers, dash and underscore. Buyers can type it in any case."
+msgstr ""
+
+#: admin/class-twtk-admin-promos.php:252
+msgid "Percentage off"
+msgstr ""
+
+#: admin/class-twtk-admin-promos.php:253
+msgid "Fixed amount off"
+msgstr ""
+
+#: admin/class-twtk-admin-promos.php:255
+msgid "Discount amount"
+msgstr ""
+
+#. translators: %s: currency code
+#: admin/class-twtk-admin-promos.php:260
+#, php-format
+msgid "For a percentage enter 10 for 10%%. For a fixed amount enter it in %s, for example 5.00."
+msgstr ""
+
+#: admin/class-twtk-admin-promos.php:280
+msgid "Only these ticket types"
+msgstr ""
+
+#: admin/class-twtk-admin-promos.php:283
+msgid "Optional. Ticket type IDs separated by commas (shown on the Ticket Types screen). Empty means every ticket. Add-ons are never discounted."
+msgstr ""
+
+#: admin/class-twtk-admin-promos.php:287
+msgid "Maximum uses"
+msgstr ""
+
+#: admin/class-twtk-admin-promos.php:290
+msgid "0 means unlimited. A use is given back if checkout is abandoned."
+msgstr ""
+
+#: admin/class-twtk-admin-promos.php:294
+msgid "Minimum order"
+msgstr ""
+
+#: admin/class-twtk-admin-promos.php:298
+msgid "Valid from"
+msgstr ""
+
+#: admin/class-twtk-admin-promos.php:302
+msgid "Valid until"
+msgstr ""
+
+#: admin/class-twtk-admin-promos.php:315
+msgid "Save promo code"
+msgstr ""
+
+#: admin/class-twtk-admin-promos.php:322
+msgid "Delete this promo code? Orders that used it keep the code text."
+msgstr ""
+
+#: admin/class-twtk-admin-promos.php:322
+msgid "Delete this code"
 msgstr ""
 
 #: admin/class-twtk-admin-questions.php:73
@@ -620,11 +907,6 @@ msgstr ""
 msgid "Question sets"
 msgstr ""
 
-#: admin/class-twtk-admin-questions.php:174
-#: admin/class-twtk-admin-waivers.php:142
-msgid "Add new"
-msgstr ""
-
 #: admin/class-twtk-admin-questions.php:176
 msgid "A question set is a list of questions a buyer answers at checkout. Attach one to a ticket type to ask it for every ticket of that type."
 msgstr ""
@@ -633,8 +915,9 @@ msgstr ""
 #: admin/class-twtk-admin-questions.php:235
 #: admin/class-twtk-admin-reports.php:173
 #: admin/class-twtk-admin-types.php:190
-#: admin/class-twtk-admin-types.php:294
-#: templates/checkout.php:161
+#: admin/class-twtk-admin-types.php:295
+#: includes/class-twtk-privacy.php:329
+#: templates/checkout.php:229
 msgid "Name"
 msgstr ""
 
@@ -654,12 +937,6 @@ msgstr ""
 
 #: admin/class-twtk-admin-questions.php:187
 msgid "No question sets yet."
-msgstr ""
-
-#: admin/class-twtk-admin-questions.php:197
-#: admin/class-twtk-admin-types.php:227
-#: admin/class-twtk-admin-waivers.php:164
-msgid "Edit"
 msgstr ""
 
 #: admin/class-twtk-admin-questions.php:200
@@ -725,13 +1002,13 @@ msgstr ""
 
 #: admin/class-twtk-admin-recipes.php:177
 #: admin/class-twtk-admin-reports.php:119
-#: admin/class-twtk-admin.php:464
+#: admin/class-twtk-admin.php:495
 msgid "You are not allowed to do that."
 msgstr ""
 
 #: admin/class-twtk-admin-recipes.php:185
-#: admin/class-twtk-admin.php:135
-#: admin/class-twtk-admin.php:136
+#: admin/class-twtk-admin.php:160
+#: admin/class-twtk-admin.php:161
 msgid "Event Templates"
 msgstr ""
 
@@ -752,12 +1029,12 @@ msgid "Event name"
 msgstr ""
 
 #: admin/class-twtk-admin-recipes.php:208
-#: admin/class-twtk-admin-types.php:345
+#: admin/class-twtk-admin-types.php:346
 msgid "Starts"
 msgstr ""
 
 #: admin/class-twtk-admin-recipes.php:212
-#: admin/class-twtk-admin-types.php:346
+#: admin/class-twtk-admin-types.php:347
 msgid "Ends"
 msgstr ""
 
@@ -778,7 +1055,7 @@ msgid "Venue address"
 msgstr ""
 
 #: admin/class-twtk-admin-recipes.php:226
-#: admin/class-twtk-admin.php:339
+#: admin/class-twtk-admin.php:370
 msgid "Overall ticket limit"
 msgstr ""
 
@@ -854,7 +1131,7 @@ msgid "%1$s refunded; %2$d ticket(s) voided."
 msgstr ""
 
 #: admin/class-twtk-admin-refunds.php:128
-#: includes/class-twtk-refunds.php:419
+#: includes/class-twtk-refunds.php:429
 msgid "Refund not found."
 msgstr ""
 
@@ -869,6 +1146,7 @@ msgid "Refunded %1$s of %2$s. Left to refund: %3$s."
 msgstr ""
 
 #: admin/class-twtk-admin-refunds.php:193
+#: includes/class-twtk-pdf.php:209
 msgid "When"
 msgstr ""
 
@@ -1012,8 +1290,8 @@ msgid "Notes"
 msgstr ""
 
 #: admin/class-twtk-admin-reports.php:244
-#: admin/class-twtk-admin.php:103
-#: admin/class-twtk-admin.php:104
+#: admin/class-twtk-admin.php:128
+#: admin/class-twtk-admin.php:129
 msgid "Ticket Reports"
 msgstr ""
 
@@ -1102,7 +1380,7 @@ msgid "Type"
 msgstr ""
 
 #: admin/class-twtk-admin-reports.php:438
-#: admin/class-twtk-admin-types.php:321
+#: admin/class-twtk-admin-types.php:322
 msgid "Capacity"
 msgstr ""
 
@@ -1163,297 +1441,493 @@ msgstr ""
 msgid "Licence is not valid."
 msgstr ""
 
+#. translators: %s: constant name
 #: admin/class-twtk-admin-settings.php:77
-#: admin/class-twtk-admin.php:143
-#: admin/class-twtk-admin.php:144
+#: admin/class-twtk-admin-settings.php:114
+#, php-format
+msgid "Set by the %s constant in wp-config.php."
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:152
+#: admin/class-twtk-admin.php:168
+#: admin/class-twtk-admin.php:169
 msgid "Ticket Settings"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:82
+#: admin/class-twtk-admin-settings.php:157
 msgid "Payments"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:84
-msgid "Tickets use the Stripe or PayPal keys and the currency from PlanIt Event Manager (Events > Settings). Only the webhook details are entered here."
+#: admin/class-twtk-admin-settings.php:159
+msgid "Tickets use the Stripe or PayPal keys and the currency from PlanIt Event Manager (Events > Settings). Webhook details are entered here, and so are the Square credentials (Square has no keys in PlanIt)."
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:88
+#: admin/class-twtk-admin-settings.php:163
 msgid "Payment method"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:91
+#: admin/class-twtk-admin-settings.php:166
 msgid "Stripe (cards)"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:92
+#: admin/class-twtk-admin-settings.php:167
 msgid "PayPal"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:94
+#: admin/class-twtk-admin-settings.php:168
+msgid "Square"
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:170
 msgid "How buyers pay for new orders. Orders already placed keep the method they used, so refunds still go to the right place. Free tickets never need a payment method."
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:98
+#: admin/class-twtk-admin-settings.php:174
 msgid "Stripe status"
 msgstr ""
 
 #. translators: 1: mode (test/live), 2: currency code
-#: admin/class-twtk-admin-settings.php:105
+#: admin/class-twtk-admin-settings.php:181
 #, php-format
 msgid "Connected in %1$s mode, currency %2$s."
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:112
+#: admin/class-twtk-admin-settings.php:188
 msgid "Not configured. Add your Stripe secret key in PlanIt Event Manager settings. Free tickets still work."
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:117
+#: admin/class-twtk-admin-settings.php:193
 msgid "Webhook endpoint"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:120
+#: admin/class-twtk-admin-settings.php:196
 msgid "In Stripe, add this URL as a separate webhook endpoint and send these events: checkout.session.completed, checkout.session.async_payment_succeeded, checkout.session.async_payment_failed, checkout.session.expired, charge.refunded, charge.dispute.created, charge.dispute.closed."
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:124
+#: admin/class-twtk-admin-settings.php:200
 msgid "Webhook signing secret"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:127
+#: admin/class-twtk-admin-settings.php:203
 msgid "Set by the TWTK_STRIPE_WEBHOOK_SECRET constant in wp-config.php."
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:130
+#: admin/class-twtk-admin-settings.php:206
 msgid "Starts with whsec_. Leave the masked value to keep the saved secret."
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:135
+#: admin/class-twtk-admin-settings.php:211
 msgid "PayPal status"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:138
+#: admin/class-twtk-admin-settings.php:214
 msgid "Not configured. Add your PayPal client ID and secret in PlanIt Event Manager settings."
 msgstr ""
 
 #. translators: %s: currency code
-#: admin/class-twtk-admin-settings.php:145
+#: admin/class-twtk-admin-settings.php:221
 #, php-format
 msgid "PayPal cannot take payments in %s here. Choose another currency in PlanIt Event Manager settings."
 msgstr ""
 
 #. translators: 1: mode (test/live), 2: currency code
-#: admin/class-twtk-admin-settings.php:156
+#: admin/class-twtk-admin-settings.php:232
 #, php-format
 msgid "Credentials found for %1$s mode, currency %2$s. Tickets use the PayPal credentials and currency from PlanIt Event Manager."
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:166
+#: admin/class-twtk-admin-settings.php:242
 msgid "PayPal webhook endpoint"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:169
+#: admin/class-twtk-admin-settings.php:245
 msgid "In the PayPal developer dashboard, add this URL as a separate webhook and send these events: Checkout order approved, Payment capture completed, pending, denied, declined, refunded and reversed, Customer dispute created and resolved. Then paste the webhook ID PayPal shows for it below. Do not reuse the ID of the PlanIt Event Manager webhook."
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:173
+#: admin/class-twtk-admin-settings.php:249
 msgid "PayPal webhook ID"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:176
+#: admin/class-twtk-admin-settings.php:252
 msgid "Set by the TWTK_PAYPAL_WEBHOOK_ID constant in wp-config.php."
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:179
+#: admin/class-twtk-admin-settings.php:255
 msgid "Without it PayPal payments still complete when the buyer returns to your site, but refunds, disputes and buyers who close the window early are not picked up."
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:184
+#: admin/class-twtk-admin-settings.php:260
+msgid "Square status"
+msgstr ""
+
+#. translators: %s: sandbox or production
+#: admin/class-twtk-admin-settings.php:268
+#, php-format
+msgid "Not configured for %s mode. Add an access token and location ID below."
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:269
+msgid "live (production)"
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:269
+msgid "test (sandbox)"
+msgstr ""
+
+#. translators: %s: currency code
+#: admin/class-twtk-admin-settings.php:280
+#, php-format
+msgid "Square cannot take payments in %s here. Choose another currency in PlanIt Event Manager settings."
+msgstr ""
+
+#. translators: 1: mode (test/live), 2: currency code
+#: admin/class-twtk-admin-settings.php:291
+#, php-format
+msgid "Credentials found for %1$s mode, currency %2$s. Test mode uses the Square sandbox, live mode uses production; the mode comes from PlanIt Event Manager."
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:301
+msgid "Square sandbox access token"
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:301
+msgid "From the Square Developer Dashboard, Credentials, Sandbox. Leave the masked value to keep the saved token."
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:302
+msgid "Square sandbox location ID"
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:302
+msgid "Developer Dashboard, Locations (sandbox)."
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:303
+msgid "Square live access token"
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:303
+msgid "From the Square Developer Dashboard, Credentials, Production. Leave the masked value to keep the saved token."
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:304
+msgid "Square live location ID"
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:304
+msgid "Developer Dashboard, Locations (production)."
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:307
+msgid "Square webhook endpoint"
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:310
+msgid "In the Square Developer Dashboard, add this URL as a webhook subscription and send these events: payment.created, payment.updated, refund.created, refund.updated, dispute.created, dispute.state.changed. Then paste the signature key Square shows for it below."
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:314
+msgid "Square webhook signature key"
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:314
+msgid "Without it Square payments still complete when the buyer returns to your site, but refunds, disputes and buyers who close the window early are not picked up."
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:315
+msgid "Square notification URL (optional)"
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:315
+msgid "Only if the URL you registered in Square is not exactly the endpoint above (for example a different domain or a plain-permalink address). Square signs the URL you registered, so the two must match."
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:318
 msgid "Hold time (minutes)"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:187
+#: admin/class-twtk-admin-settings.php:321
 msgid "How long tickets are held while the buyer pays (30 to 120). Stripe requires at least 30 minutes."
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:192
+#: admin/class-twtk-admin-settings.php:326
 msgid "Ticket pages"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:195
+#: admin/class-twtk-admin-settings.php:329
 msgid "Show tickets on event pages"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:195
+#: admin/class-twtk-admin-settings.php:329
 msgid "Adds the ticket form below the content of single events that have ticket types. Turn off to place [planit_tickets] yourself."
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:196
+#: admin/class-twtk-admin-settings.php:330
 msgid "Show \"Only N left\""
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:196
+#: admin/class-twtk-admin-settings.php:330
 msgid "Shown when 10 or fewer remain."
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:197
+#: admin/class-twtk-admin-settings.php:331
 msgid "Add-ons need a ticket"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:197
+#: admin/class-twtk-admin-settings.php:331
 msgid "An order that contains an add-on must also contain a ticket."
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:200
+#: admin/class-twtk-admin-settings.php:334
 msgid "Max tickets per order"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:204
+#: admin/class-twtk-admin-settings.php:338
 msgid "Order page"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:212
+#: admin/class-twtk-admin-settings.php:346
 msgid "The event page (default)"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:217
+#: admin/class-twtk-admin-settings.php:351
 msgid "Optional page containing [planit_tickets_order]. Buyers land here after paying."
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:222
+#: admin/class-twtk-admin-settings.php:356
+msgid "Fees and tax"
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:357
+msgid "Optional. Passes a service fee and sales tax on to the buyer. They are shown as separate lines at checkout, on the order page and in emails. Free orders never carry either. Check your local tax rules; this is a calculator, not tax advice."
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:360
+msgid "Service fee (%)"
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:360
+msgid "Percentage of the amount after any discount, for example 3 or 2.9. Leave empty for none."
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:361
+msgid "Service fee (fixed per order)"
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:361
+msgid "Added to the percentage, for example 0.30. Leave empty for none."
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:362
+msgid "Fee label"
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:362
+msgid "Defaults to \"Service fee\"."
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:365
+#: includes/class-twtk-adjustments.php:74
+#: includes/class-twtk-adjustments.php:233
+msgid "Tax"
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:368
+msgid "Do not add tax"
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:369
+msgid "Add tax on top of the prices"
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:370
+msgid "Prices already include tax (show it on receipts)"
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:375
+msgid "Tax rate (%)"
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:375
+msgid "For example 8.25."
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:376
+msgid "Tax label"
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:376
+msgid "Defaults to \"Tax\". Use VAT, GST or similar if you prefer."
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:377
+msgid "Tax the service fee too"
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:377
+msgid "When on, the fee is part of the taxable amount."
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:383
+msgid "Hold approved spaces for (hours)"
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:383
+msgid "After you approve an application, its spaces are held this long while the applicant pays. Then they are released."
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:386
 msgid "Emails"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:225
+#: admin/class-twtk-admin-settings.php:389
 msgid "From name"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:226
+#: admin/class-twtk-admin-settings.php:390
 msgid "From email"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:226
+#: admin/class-twtk-admin-settings.php:390
 msgid "Use an address on your own domain for best delivery."
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:227
+#: admin/class-twtk-admin-settings.php:391
 msgid "Subject"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:227
+#: admin/class-twtk-admin-settings.php:391
 msgid "Placeholders: {event}, {order}."
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:228
+#: admin/class-twtk-admin-settings.php:392
 msgid "Notify on each sale"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:228
+#: admin/class-twtk-admin-settings.php:392
 msgid "Comma separated. Leave empty to notify the site admin address."
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:231
+#: admin/class-twtk-admin-settings.php:395
 msgid "Intro text"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:235
+#: admin/class-twtk-admin-settings.php:399
 msgid "Footer text"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:240
+#: admin/class-twtk-admin-settings.php:403
+msgid "PDF tickets"
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:403
+msgid "Show a \"Download PDF tickets\" button on the order page. One printable page per ticket, with the QR code."
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:404
+msgid "Attach the PDF to the tickets email"
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:404
+msgid "Off by default: attachments can hurt email delivery. The email always links to the order page."
+msgstr ""
+
+#: admin/class-twtk-admin-settings.php:408
 msgid "Refunds, reminders and retention"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:242
+#: admin/class-twtk-admin-settings.php:410
 msgid "Email buyers about refunds"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:242
+#: admin/class-twtk-admin-settings.php:410
 msgid "Sends a short confirmation when you refund an order. You can still switch it off per refund."
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:244
-#: admin/class-twtk-admin.php:366
-#: includes/class-twtk-email.php:220
-#: includes/class-twtk-email.php:398
-#: templates/checkout.php:259
-#: templates/email-tickets.php:103
+#: admin/class-twtk-admin-settings.php:412
+#: admin/class-twtk-admin.php:397
+#: includes/class-twtk-email.php:232
+#: includes/class-twtk-email.php:417
+#: includes/class-twtk-ticket-pdf.php:116
+#: templates/checkout.php:327
+#: templates/email-tickets.php:114
 msgid "Refund policy"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:247
+#: admin/class-twtk-admin-settings.php:415
 msgid "Shown at checkout and in the tickets email. An event can override it in its Tickets box."
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:251
+#: admin/class-twtk-admin-settings.php:419
 msgid "Reminder email (days before)"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:251
+#: admin/class-twtk-admin-settings.php:419
 msgid "0 turns reminders off. Sent once per ticket holder, and can be skipped per event."
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:252
+#: admin/class-twtk-admin-settings.php:420
 msgid "Erase attendee answers after (days)"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:252
+#: admin/class-twtk-admin-settings.php:420
 msgid "0 keeps them forever. Otherwise answers and waiver typed names are blanked this many days after the event; orders and amounts stay."
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:256
+#: admin/class-twtk-admin-settings.php:424
 msgid "Privacy and data"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:259
+#: admin/class-twtk-admin-settings.php:427
 msgid "Visitor IP address"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:262
+#: admin/class-twtk-admin-settings.php:430
 msgid "Store a one-way hash (recommended)"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:263
+#: admin/class-twtk-admin-settings.php:431
 msgid "Store the raw address (waiver evidence)"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:267
+#: admin/class-twtk-admin-settings.php:435
 msgid "Delete all data on uninstall"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:267
+#: admin/class-twtk-admin-settings.php:435
 msgid "Removes orders, tickets and settings when the plugin is deleted. Off by default: deactivating never deletes data."
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:273
+#: admin/class-twtk-admin-settings.php:441
 msgid "Licence"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:275
+#: admin/class-twtk-admin-settings.php:443
 msgid "This site is running in a development or demo environment: ticket sales are enabled without a key."
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:280
+#: admin/class-twtk-admin-settings.php:448
 msgid "Status: active"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:281
+#: admin/class-twtk-admin-settings.php:449
 msgid "Status: not active"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:291
-#: admin/class-twtk-admin-settings.php:292
+#: admin/class-twtk-admin-settings.php:459
+#: admin/class-twtk-admin-settings.php:460
 msgid "Licence key"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:295
+#: admin/class-twtk-admin-settings.php:463
 msgid "Activate"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:296
+#: admin/class-twtk-admin-settings.php:464
 msgid "Re-check"
 msgstr ""
 
-#: admin/class-twtk-admin-settings.php:297
+#: admin/class-twtk-admin-settings.php:465
 msgid "Deactivate on this site"
 msgstr ""
 
@@ -1470,8 +1944,8 @@ msgid "Ticket type not found."
 msgstr ""
 
 #: admin/class-twtk-admin-types.php:141
-#: admin/class-twtk-admin.php:87
-#: admin/class-twtk-admin.php:88
+#: admin/class-twtk-admin.php:89
+#: admin/class-twtk-admin.php:90
 msgid "Ticket Types"
 msgstr ""
 
@@ -1484,7 +1958,7 @@ msgid "Go"
 msgstr ""
 
 #: admin/class-twtk-admin-types.php:191
-#: admin/class-twtk-admin-types.php:285
+#: admin/class-twtk-admin-types.php:286
 msgid "Kind"
 msgstr ""
 
@@ -1501,7 +1975,7 @@ msgid "No ticket types yet. Add one below."
 msgstr ""
 
 #: admin/class-twtk-admin-types.php:205
-#: templates/checkout.php:308
+#: templates/checkout.php:378
 msgid "Add-on"
 msgstr ""
 
@@ -1510,131 +1984,143 @@ msgid "Delete this ticket type? Types that already have orders are archived inst
 msgstr ""
 
 #: admin/class-twtk-admin-types.php:251
-#: admin/class-twtk-admin.php:209
+#: admin/class-twtk-admin.php:234
 msgid "New ticket types need an active licence."
 msgstr ""
 
-#: admin/class-twtk-admin-types.php:277
+#: admin/class-twtk-admin-types.php:278
 msgid "Edit ticket type"
 msgstr ""
 
-#: admin/class-twtk-admin-types.php:277
-#: admin/class-twtk-admin-types.php:418
+#: admin/class-twtk-admin-types.php:278
+#: admin/class-twtk-admin-types.php:427
 msgid "Add ticket type"
 msgstr ""
 
-#: admin/class-twtk-admin-types.php:288
+#: admin/class-twtk-admin-types.php:289
 msgid "Ticket (admits people)"
 msgstr ""
 
-#: admin/class-twtk-admin-types.php:289
+#: admin/class-twtk-admin-types.php:290
 msgid "Add-on (no entry, e.g. parking or a t-shirt)"
 msgstr ""
 
-#: admin/class-twtk-admin-types.php:298
+#: admin/class-twtk-admin-types.php:299
 msgid "Description"
 msgstr ""
 
 #. translators: %s: currency code
-#: admin/class-twtk-admin-types.php:305
+#: admin/class-twtk-admin-types.php:306
 #, php-format
 msgid "Price (%s)"
 msgstr ""
 
-#: admin/class-twtk-admin-types.php:310
+#: admin/class-twtk-admin-types.php:311
 msgid "0 makes the ticket free."
 msgstr ""
 
-#: admin/class-twtk-admin-types.php:314
+#: admin/class-twtk-admin-types.php:315
 msgid "Early-bird pricing"
 msgstr ""
 
-#: admin/class-twtk-admin-types.php:317
+#: admin/class-twtk-admin-types.php:318
 msgid "One line per tier: \"until date = price\". Until that date (site time) the tier price applies instead of the price above. A date alone means the end of that day."
 msgstr ""
 
-#: admin/class-twtk-admin-types.php:324
+#: admin/class-twtk-admin-types.php:325
 msgid "0 means unlimited. It cannot go below what is already sold or on hold."
 msgstr ""
 
-#: admin/class-twtk-admin-types.php:328
+#: admin/class-twtk-admin-types.php:329
 msgid "Per order"
 msgstr ""
 
-#: admin/class-twtk-admin-types.php:330
+#: admin/class-twtk-admin-types.php:331
 msgid "Min"
 msgstr ""
 
-#: admin/class-twtk-admin-types.php:331
+#: admin/class-twtk-admin-types.php:332
 msgid "Max"
 msgstr ""
 
-#: admin/class-twtk-admin-types.php:335
+#: admin/class-twtk-admin-types.php:336
 msgid "Entry"
 msgstr ""
 
-#: admin/class-twtk-admin-types.php:337
+#: admin/class-twtk-admin-types.php:338
 msgid "Admits (people per ticket)"
 msgstr ""
 
-#: admin/class-twtk-admin-types.php:338
+#: admin/class-twtk-admin-types.php:339
 msgid "Check-ins allowed"
 msgstr ""
 
-#: admin/class-twtk-admin-types.php:339
+#: admin/class-twtk-admin-types.php:340
 msgid "Ignored for add-ons."
 msgstr ""
 
-#: admin/class-twtk-admin-types.php:343
+#: admin/class-twtk-admin-types.php:344
 msgid "Sale window (site time)"
 msgstr ""
 
-#: admin/class-twtk-admin-types.php:353
+#: admin/class-twtk-admin-types.php:354
 msgid "Active (on sale)"
 msgstr ""
 
-#: admin/class-twtk-admin-types.php:354
+#: admin/class-twtk-admin-types.php:355
 msgid "Hidden"
 msgstr ""
 
-#: admin/class-twtk-admin-types.php:355
+#: admin/class-twtk-admin-types.php:356
 msgid "Archived"
 msgstr ""
 
-#: admin/class-twtk-admin-types.php:360
+#: admin/class-twtk-admin-types.php:361
 msgid "Question set"
 msgstr ""
 
-#: admin/class-twtk-admin-types.php:363
-#: admin/class-twtk-admin.php:358
+#: admin/class-twtk-admin-types.php:364
+#: admin/class-twtk-admin.php:389
 msgid "None"
 msgstr ""
 
-#: admin/class-twtk-admin-types.php:369
+#: admin/class-twtk-admin-types.php:370
 msgid "Questions asked for each ticket of this type (and for the order, if the set has order-level questions)."
 msgstr ""
 
-#: admin/class-twtk-admin-types.php:382
+#: admin/class-twtk-admin-types.php:383
 msgid "Manage question sets"
 msgstr ""
 
-#: admin/class-twtk-admin-types.php:390
+#: admin/class-twtk-admin-types.php:388
+msgid "Approval"
+msgstr ""
+
+#: admin/class-twtk-admin-types.php:391
+msgid "Requires an application (approve, then pay)"
+msgstr ""
+
+#: admin/class-twtk-admin-types.php:392
+msgid "For vendor, sponsor and similar spaces. Buyers send an application instead of paying; you approve it under Tickets > Applications, which holds the spaces and emails them a payment link. Tickets only."
+msgstr ""
+
+#: admin/class-twtk-admin-types.php:399
 msgid "Use the event default (if any)"
 msgstr ""
 
-#: admin/class-twtk-admin-types.php:396
+#: admin/class-twtk-admin-types.php:405
 msgid "Buyers must accept this waiver to buy this ticket."
 msgstr ""
 
-#: admin/class-twtk-admin-types.php:409
+#: admin/class-twtk-admin-types.php:418
 msgid "Manage waivers"
 msgstr ""
 
-#: admin/class-twtk-admin-types.php:414
+#: admin/class-twtk-admin-types.php:423
 msgid "Sort order"
 msgstr ""
 
-#: admin/class-twtk-admin-types.php:418
+#: admin/class-twtk-admin-types.php:427
 msgid "Save ticket type"
 msgstr ""
 
@@ -1647,8 +2133,8 @@ msgid "Use this file"
 msgstr ""
 
 #: admin/class-twtk-admin-waivers.php:141
-#: admin/class-twtk-admin.php:119
-#: admin/class-twtk-admin.php:120
+#: admin/class-twtk-admin.php:144
+#: admin/class-twtk-admin.php:145
 msgid "Waivers"
 msgstr ""
 
@@ -1754,187 +2240,367 @@ msgstr ""
 msgid "Content hash"
 msgstr ""
 
-#: admin/class-twtk-admin.php:66
+#: admin/class-twtk-admin.php:68
 msgid "Settings"
 msgstr ""
 
-#: admin/class-twtk-admin.php:111
+#: admin/class-twtk-admin.php:98
+msgid "Ticket Applications"
+msgstr ""
+
+#. translators: %s: number of applications waiting
+#: admin/class-twtk-admin.php:102
+#, php-format
+msgid "Applications %s"
+msgstr ""
+
 #: admin/class-twtk-admin.php:112
+#: admin/class-twtk-admin.php:113
+msgid "Promo Codes"
+msgstr ""
+
+#: admin/class-twtk-admin.php:136
+#: admin/class-twtk-admin.php:137
 msgid "Question Sets"
 msgstr ""
 
-#: admin/class-twtk-admin.php:127
-#: admin/class-twtk-admin.php:128
+#: admin/class-twtk-admin.php:152
+#: admin/class-twtk-admin.php:153
 msgid "Ticket Check-in"
 msgstr ""
 
-#: admin/class-twtk-admin.php:204
+#: admin/class-twtk-admin.php:229
 msgid "Ticket type saved."
 msgstr ""
 
-#: admin/class-twtk-admin.php:205
+#: admin/class-twtk-admin.php:230
 msgid "Ticket type deleted."
 msgstr ""
 
-#: admin/class-twtk-admin.php:206
+#: admin/class-twtk-admin.php:231
 msgid "This ticket type has orders, so it was archived instead of deleted."
 msgstr ""
 
-#: admin/class-twtk-admin.php:207
+#: admin/class-twtk-admin.php:232
 msgid "The ticket type could not be saved. Please check the fields below."
 msgstr ""
 
-#: admin/class-twtk-admin.php:208
-#: includes/class-twtk-ticket-types.php:261
+#: admin/class-twtk-admin.php:233
+#: includes/class-twtk-ticket-types.php:265
 msgid "Capacity cannot be lower than the tickets already sold or on hold. Other changes were saved."
 msgstr ""
 
-#: admin/class-twtk-admin.php:210
+#: admin/class-twtk-admin.php:235
 msgid "Tickets email resent."
 msgstr ""
 
-#: admin/class-twtk-admin.php:211
+#: admin/class-twtk-admin.php:236
 msgid "The email could not be sent. See the order timeline."
 msgstr ""
 
-#: admin/class-twtk-admin.php:212
+#: admin/class-twtk-admin.php:237
 msgid "Note added."
 msgstr ""
 
-#: admin/class-twtk-admin.php:213
+#: admin/class-twtk-admin.php:238
 msgid "The hold was released."
 msgstr ""
 
-#: admin/class-twtk-admin.php:214
+#: admin/class-twtk-admin.php:239
 msgid "The hold could not be released yet (payment may be completing). Check again shortly."
 msgstr ""
 
-#: admin/class-twtk-admin.php:215
+#: admin/class-twtk-admin.php:240
 msgid "Bulk action finished."
 msgstr ""
 
-#: admin/class-twtk-admin.php:216
+#: admin/class-twtk-admin.php:241
 msgid "Licence updated."
 msgstr ""
 
-#: admin/class-twtk-admin.php:217
+#: admin/class-twtk-admin.php:242
 msgid "The licence action failed."
 msgstr ""
 
-#: admin/class-twtk-admin.php:218
+#: admin/class-twtk-admin.php:243
 msgid "Question set saved."
 msgstr ""
 
-#: admin/class-twtk-admin.php:219
+#: admin/class-twtk-admin.php:244
 msgid "Question set deleted."
 msgstr ""
 
-#: admin/class-twtk-admin.php:220
+#: admin/class-twtk-admin.php:245
 msgid "That question set is used by a ticket type, so it was not deleted."
 msgstr ""
 
-#: admin/class-twtk-admin.php:221
+#: admin/class-twtk-admin.php:246
 msgid "The question set was not saved:"
 msgstr ""
 
-#: admin/class-twtk-admin.php:222
+#: admin/class-twtk-admin.php:247
 msgid "Waiver saved."
 msgstr ""
 
-#: admin/class-twtk-admin.php:223
+#: admin/class-twtk-admin.php:248
 msgid "The waiver was not saved:"
 msgstr ""
 
-#: admin/class-twtk-admin.php:224
+#: admin/class-twtk-admin.php:249
 msgid "Check-in:"
 msgstr ""
 
-#: admin/class-twtk-admin.php:225
+#: admin/class-twtk-admin.php:250
 msgid "Event waiver saved."
 msgstr ""
 
-#: admin/class-twtk-admin.php:226
+#: admin/class-twtk-admin.php:251
 msgid "Refund sent."
 msgstr ""
 
-#: admin/class-twtk-admin.php:227
+#: admin/class-twtk-admin.php:252
 msgid "The refund was not made:"
 msgstr ""
 
-#: admin/class-twtk-admin.php:228
+#: admin/class-twtk-admin.php:253
 msgid "Refund assigned."
 msgstr ""
 
-#: admin/class-twtk-admin.php:229
+#: admin/class-twtk-admin.php:254
 msgid "Done."
 msgstr ""
 
-#: admin/class-twtk-admin.php:230
+#: admin/class-twtk-admin.php:255
 msgid "The draft event was created with its tickets. Check the details, then publish when you are ready."
 msgstr ""
 
-#: admin/class-twtk-admin.php:231
+#: admin/class-twtk-admin.php:256
 msgid "The draft copy was created with its tickets. Check the dates, then publish when you are ready."
 msgstr ""
 
-#: admin/class-twtk-admin.php:232
+#: admin/class-twtk-admin.php:257
 msgid "The event was not created:"
 msgstr ""
 
-#: admin/class-twtk-admin.php:299
+#: admin/class-twtk-admin.php:258
+msgid "Promo code saved."
+msgstr ""
+
+#: admin/class-twtk-admin.php:259
+msgid "Promo code deleted."
+msgstr ""
+
+#: admin/class-twtk-admin.php:260
+msgid "The promo code was not saved:"
+msgstr ""
+
+#: admin/class-twtk-admin.php:261
+msgid "Application approved. The spaces are held and the applicant was emailed a payment link."
+msgstr ""
+
+#: admin/class-twtk-admin.php:262
+msgid "Application declined."
+msgstr ""
+
+#: admin/class-twtk-admin.php:263
+msgid "The application was not changed:"
+msgstr ""
+
+#: admin/class-twtk-admin.php:330
 msgid "You do not have access to ticket settings."
 msgstr ""
 
 #. translators: 1: number of ticket types, 2: tickets sold
-#: admin/class-twtk-admin.php:311
+#: admin/class-twtk-admin.php:342
 #, php-format
 msgid "%1$d ticket type, %2$d sold."
 msgid_plural "%1$d ticket types, %2$d sold."
 msgstr[0] ""
 msgstr[1] ""
 
-#: admin/class-twtk-admin.php:326
+#: admin/class-twtk-admin.php:357
 msgid "Manage tickets"
 msgstr ""
 
-#: admin/class-twtk-admin.php:336
+#: admin/class-twtk-admin.php:367
 msgid "View orders"
 msgstr ""
 
-#: admin/class-twtk-admin.php:341
+#: admin/class-twtk-admin.php:372
 msgid "0 = no overall limit"
 msgstr ""
 
 #. translators: 1: seats held or sold, 2: seats left
-#: admin/class-twtk-admin.php:347
+#: admin/class-twtk-admin.php:378
 #, php-format
 msgid "%1$d tickets sold or on hold, %2$d left. "
 msgstr ""
 
-#: admin/class-twtk-admin.php:353
+#: admin/class-twtk-admin.php:384
 msgid "Caps all ticket types together (add-ons are not counted). Each type can still have its own limit. It cannot go below what is already sold or on hold."
 msgstr ""
 
-#: admin/class-twtk-admin.php:357
+#: admin/class-twtk-admin.php:388
 msgid "Default waiver"
 msgstr ""
 
-#: admin/class-twtk-admin.php:363
+#: admin/class-twtk-admin.php:394
 msgid "Asked of every buyer for this event unless the ticket type has its own waiver."
 msgstr ""
 
-#: admin/class-twtk-admin.php:368
+#: admin/class-twtk-admin.php:399
 msgid "Shown at checkout and in the tickets email. Leave empty to use the one in Settings."
 msgstr ""
 
-#: admin/class-twtk-admin.php:371
+#: admin/class-twtk-admin.php:402
 msgid "Do not send reminder emails for this event"
 msgstr ""
 
 #. translators: %d: tickets already sold or on hold
-#: admin/class-twtk-admin.php:435
+#: admin/class-twtk-admin.php:466
 #, php-format
 msgid "The overall ticket limit was not changed: %d tickets are already sold or on hold, and the limit cannot be lower than that."
+msgstr ""
+
+#: includes/class-twtk-adjustments.php:71
+#: includes/class-twtk-adjustments.php:223
+msgid "Service fee"
+msgstr ""
+
+#. translators: %s: promo code
+#: includes/class-twtk-adjustments.php:253
+#, php-format
+msgid "Discount (%s)"
+msgstr ""
+
+#: includes/class-twtk-adjustments.php:274
+msgid "included in the total"
+msgstr ""
+
+#: includes/class-twtk-applications.php:141
+msgid "Applications are not open right now."
+msgstr ""
+
+#: includes/class-twtk-applications.php:148
+#: includes/class-twtk-builder.php:780
+#: includes/class-twtk-builder.php:1149
+#: includes/class-twtk-checkout.php:84
+#: includes/class-twtk-checkout.php:87
+msgid "That event could not be found."
+msgstr ""
+
+#: includes/class-twtk-applications.php:152
+msgid "That option is not available for applications."
+msgstr ""
+
+#. translators: 1: minimum, 2: maximum
+#: includes/class-twtk-applications.php:165
+#, php-format
+msgid "Please ask for between %1$d and %2$d."
+msgstr ""
+
+#: includes/class-twtk-applications.php:174
+#: includes/class-twtk-checkout.php:108
+msgid "Please enter your name."
+msgstr ""
+
+#: includes/class-twtk-applications.php:177
+#: includes/class-twtk-checkout.php:111
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: includes/class-twtk-applications.php:188
+msgid "You already have an application for this. We will email you when it has been reviewed."
+msgstr ""
+
+#: includes/class-twtk-applications.php:212
+msgid "Could not save your application. Please try again."
+msgstr ""
+
+#: includes/class-twtk-applications.php:265
+msgid "This application cannot be approved from its current status."
+msgstr ""
+
+#: includes/class-twtk-applications.php:278
+#: includes/class-twtk-applications.php:338
+msgid "This application was just changed by someone else. Reload and check it."
+msgstr ""
+
+#: includes/class-twtk-applications.php:283
+msgid "There is not enough capacity left to approve this application."
+msgstr ""
+
+#: includes/class-twtk-applications.php:326
+msgid "This application cannot be declined from its current status."
+msgstr ""
+
+#. translators: %s: event title
+#: includes/class-twtk-applications.php:510
+#, php-format
+msgid "We received your application for %s"
+msgstr ""
+
+#. translators: %s: applicant name
+#. translators: %s: buyer name
+#: includes/class-twtk-applications.php:515
+#: includes/class-twtk-applications.php:562
+#: includes/class-twtk-email.php:402
+#, php-format
+msgid "Hello %s,"
+msgstr ""
+
+#. translators: 1: quantity, 2: ticket name, 3: event title
+#: includes/class-twtk-applications.php:519
+#, php-format
+msgid "Thank you. We received your application for %1$d x %2$s at %3$s."
+msgstr ""
+
+#: includes/class-twtk-applications.php:524
+msgid "Nothing has been charged. We will email you when it has been reviewed. If it is approved, that email has a private link to pay."
+msgstr ""
+
+#. translators: 1: applicant name, 2: event title
+#: includes/class-twtk-applications.php:531
+#, php-format
+msgid "[Tickets] New application from %1$s - %2$s"
+msgstr ""
+
+#. translators: 1: quantity, 2: ticket name
+#: includes/class-twtk-applications.php:538
+#, php-format
+msgid "Requested: %1$d x %2$s"
+msgstr ""
+
+#. translators: %s: event title
+#: includes/class-twtk-applications.php:569
+#, php-format
+msgid "Good news: your application for %s was approved."
+msgstr ""
+
+#. translators: %d: hours
+#: includes/class-twtk-applications.php:574
+#, php-format
+msgid "We are holding your space for %d hour. Use your private link to pay and receive your tickets:"
+msgid_plural "We are holding your space for %d hours. Use your private link to pay and receive your tickets:"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: event title
+#: includes/class-twtk-applications.php:580
+#, php-format
+msgid "Your application for %s was approved"
+msgstr ""
+
+#. translators: %s: event title
+#: includes/class-twtk-applications.php:586
+#, php-format
+msgid "Thank you for applying for %s. We are not able to offer you a space this time."
+msgstr ""
+
+#. translators: %s: event title
+#: includes/class-twtk-applications.php:591
+#, php-format
+msgid "About your application for %s"
 msgstr ""
 
 #: includes/class-twtk-blocks.php:112
@@ -2260,13 +2926,6 @@ msgstr ""
 msgid "The recipe has problems."
 msgstr ""
 
-#: includes/class-twtk-builder.php:780
-#: includes/class-twtk-builder.php:1149
-#: includes/class-twtk-checkout.php:81
-#: includes/class-twtk-checkout.php:84
-msgid "That event could not be found."
-msgstr ""
-
 #: includes/class-twtk-builder.php:805
 msgid "The event could not be saved."
 msgstr ""
@@ -2337,114 +2996,124 @@ msgstr ""
 msgid "[undone by user %d]"
 msgstr ""
 
-#: includes/class-twtk-checkout.php:76
-#: public/class-twtk-public.php:371
+#: includes/class-twtk-checkout.php:79
+#: public/class-twtk-public.php:518
 msgid "Ticket sales are not available right now."
 msgstr ""
 
-#: includes/class-twtk-checkout.php:95
-#: public/class-twtk-public.php:375
+#: includes/class-twtk-checkout.php:98
+#: public/class-twtk-public.php:522
 msgid "Ticket sales are not available for this event."
 msgstr ""
 
-#: includes/class-twtk-checkout.php:100
+#: includes/class-twtk-checkout.php:103
 msgid "Choose at least one ticket."
 msgstr ""
 
-#: includes/class-twtk-checkout.php:105
-msgid "Please enter your name."
-msgstr ""
-
-#: includes/class-twtk-checkout.php:108
-msgid "Please enter a valid email address."
-msgstr ""
-
-#: includes/class-twtk-checkout.php:125
-#: includes/class-twtk-checkout.php:330
+#: includes/class-twtk-checkout.php:128
+#: includes/class-twtk-checkout.php:378
 msgid "One of the selected tickets is no longer available."
 msgstr ""
 
+#. translators: %s: ticket name
+#: includes/class-twtk-checkout.php:136
+#, php-format
+msgid "%s needs an approved application before it can be bought."
+msgstr ""
+
 #. translators: 1: ticket name, 2: minimum, 3: maximum
-#: includes/class-twtk-checkout.php:140
+#: includes/class-twtk-checkout.php:154
 #, php-format
 msgid "%1$s: choose between %2$d and %3$d per order."
 msgstr ""
 
-#: includes/class-twtk-checkout.php:152
+#: includes/class-twtk-checkout.php:166
 msgid "These tickets cannot be bought together."
 msgstr ""
 
 #. translators: 1: ticket name, 2: ticket number
-#: includes/class-twtk-checkout.php:184
+#: includes/class-twtk-checkout.php:198
 #, php-format
 msgid "Please enter a name for %1$s, ticket %2$d."
 msgstr ""
 
-#: includes/class-twtk-checkout.php:194
+#: includes/class-twtk-checkout.php:208
 msgid "An attendee email address is not valid."
 msgstr ""
 
 #. translators: 1: ticket name, 2: ticket number
-#: includes/class-twtk-checkout.php:209
+#: includes/class-twtk-checkout.php:223
 #: includes/class-twtk-waivers.php:305
 #, php-format
 msgid "%1$s, ticket %2$d"
 msgstr ""
 
 #. translators: %d: maximum tickets per order
-#: includes/class-twtk-checkout.php:235
+#: includes/class-twtk-checkout.php:249
 #, php-format
 msgid "You can buy up to %d tickets in one order."
 msgstr ""
 
-#: includes/class-twtk-checkout.php:241
+#: includes/class-twtk-checkout.php:255
 msgid "Add-ons can only be bought together with a ticket."
 msgstr ""
 
-#: includes/class-twtk-checkout.php:268
-#: includes/class-twtk-checkout.php:271
+#: includes/class-twtk-checkout.php:305
+#: includes/class-twtk-checkout.php:308
+#: includes/class-twtk-checkout.php:312
 #: includes/class-twtk-gateway-paypal.php:169
-#: includes/class-twtk-gateway-paypal.php:342
-#: includes/class-twtk-gateway-stripe.php:165
+#: includes/class-twtk-gateway-paypal.php:337
+#: includes/class-twtk-gateway-square.php:202
+#: includes/class-twtk-gateway-square.php:311
+#: includes/class-twtk-gateway-stripe.php:177
 msgid "Payments are not configured yet. Please contact the event organiser."
 msgstr ""
 
 #. translators: %s: ticket name
-#: includes/class-twtk-checkout.php:314
+#: includes/class-twtk-checkout.php:362
 #, php-format
 msgid "%s is not on sale yet."
 msgstr ""
 
 #. translators: %s: ticket name
-#: includes/class-twtk-checkout.php:320
+#: includes/class-twtk-checkout.php:368
 #, php-format
 msgid "Sales for %s have ended."
 msgstr ""
 
 #. translators: %s: ticket name
-#: includes/class-twtk-checkout.php:326
+#: includes/class-twtk-checkout.php:374
 #, php-format
 msgid "%s is sold out."
 msgstr ""
 
-#: includes/class-twtk-checkout.php:357
+#: includes/class-twtk-checkout.php:405
 msgid "You already have tickets on hold. Please finish that checkout or wait for it to expire."
 msgstr ""
 
-#: includes/class-twtk-checkout.php:421
+#: includes/class-twtk-checkout.php:431
+#: includes/class-twtk-promo.php:268
+msgid "That promo code has been used up."
+msgstr ""
+
+#: includes/class-twtk-checkout.php:496
 msgid "Sent to PayPal."
 msgstr ""
 
-#: includes/class-twtk-checkout.php:425
+#: includes/class-twtk-checkout.php:500
+msgid "Sent to Square."
+msgstr ""
+
+#: includes/class-twtk-checkout.php:504
 msgid "Sent to Stripe Checkout."
 msgstr ""
 
-#: includes/class-twtk-checkout.php:429
+#: includes/class-twtk-checkout.php:508
 msgid "Payment session could not be created; hold released."
 msgstr ""
 
 #. translators: 1: ticket name, 2: number left
-#: includes/class-twtk-checkout.php:457
+#: includes/class-twtk-checkout.php:536
 #, php-format
 msgid "Only %2$d left for %1$s. Please lower the quantity."
 msgid_plural "Only %2$d left for %1$s. Please lower the quantity."
@@ -2452,12 +3121,12 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %s: ticket name
-#: includes/class-twtk-checkout.php:464
+#: includes/class-twtk-checkout.php:543
 #, php-format
 msgid "Sorry, %s just sold out."
 msgstr ""
 
-#: includes/class-twtk-checkout.php:486
+#: includes/class-twtk-checkout.php:569
 msgid "Buyer cancelled checkout; hold released."
 msgstr ""
 
@@ -2527,84 +3196,78 @@ msgstr ""
 msgid "Your tickets for %s"
 msgstr ""
 
-#: includes/class-twtk-email.php:223
+#: includes/class-twtk-email.php:235
 msgid "Your tickets (show the QR code at the door):"
 msgstr ""
 
-#: includes/class-twtk-email.php:284
+#: includes/class-twtk-email.php:300
 msgid "Tickets email sent to the buyer."
 msgstr ""
 
-#: includes/class-twtk-email.php:284
+#: includes/class-twtk-email.php:300
 msgid "Tickets email could not be sent."
 msgstr ""
 
 #. translators: 1: order number, 2: event title
-#: includes/class-twtk-email.php:321
+#: includes/class-twtk-email.php:337
 #, php-format
 msgid "New paid order #%1$d for %2$s."
 msgstr ""
 
 #. translators: 1: order number, 2: event title
-#: includes/class-twtk-email.php:332
+#: includes/class-twtk-email.php:351
 #, php-format
 msgid "[Tickets] New order #%1$d - %2$s"
 msgstr ""
 
 #. translators: 1: event title, 2: date and time
-#: includes/class-twtk-email.php:354
+#: includes/class-twtk-email.php:373
 #, php-format
 msgid "A reminder: %1$s is coming up (%2$s). Your tickets are below. Please show the QR code at the door."
 msgstr ""
 
-#: includes/class-twtk-email.php:356
+#: includes/class-twtk-email.php:375
 msgid "see the event page"
 msgstr ""
 
 #. translators: %s: event title
-#: includes/class-twtk-email.php:362
+#: includes/class-twtk-email.php:381
 #, php-format
 msgid "Reminder: %s is coming up"
 msgstr ""
 
-#. translators: %s: buyer name
-#: includes/class-twtk-email.php:383
-#, php-format
-msgid "Hello %s,"
-msgstr ""
-
 #. translators: 1: amount, 2: event title, 3: order number
-#: includes/class-twtk-email.php:387
+#: includes/class-twtk-email.php:406
 #, php-format
 msgid "We have refunded %1$s for %2$s (order #%3$d). It can take a few days to appear on your statement."
 msgstr ""
 
-#: includes/class-twtk-email.php:393
+#: includes/class-twtk-email.php:412
 msgid "The refunded tickets can no longer be used to enter the event."
 msgstr ""
 
 #. translators: %s: event title
-#: includes/class-twtk-email.php:406
+#: includes/class-twtk-email.php:425
 #, php-format
 msgid "Your refund for %s"
 msgstr ""
 
-#: includes/class-twtk-email.php:411
+#: includes/class-twtk-email.php:430
 msgid "Refund email sent to the buyer."
 msgstr ""
 
-#: includes/class-twtk-email.php:411
+#: includes/class-twtk-email.php:430
 msgid "Refund email could not be sent."
 msgstr ""
 
 #. translators: %s: event title
-#: includes/class-twtk-email.php:431
+#: includes/class-twtk-email.php:450
 #, php-format
 msgid "Your payment for %s was refunded"
 msgstr ""
 
 #. translators: 1: buyer name, 2: event title, 3: amount
-#: includes/class-twtk-email.php:437
+#: includes/class-twtk-email.php:456
 #, php-format
 msgid ""
 "Hello %1$s,\n"
@@ -2615,26 +3278,27 @@ msgid ""
 msgstr ""
 
 #. translators: %d: order number
-#: includes/class-twtk-email.php:448
+#: includes/class-twtk-email.php:467
 #, php-format
 msgid "[Tickets] Late payment on order #%d was refunded automatically"
 msgstr ""
 
-#: includes/class-twtk-email.php:451
+#: includes/class-twtk-email.php:470
 msgid "The payment arrived after the hold expired and no seats were left, so it was refunded in full and the buyer was emailed."
 msgstr ""
 
-#: includes/class-twtk-email.php:497
+#: includes/class-twtk-email.php:535
 msgid "Here are the links to your tickets:"
 msgstr ""
 
-#: includes/class-twtk-email.php:501
+#: includes/class-twtk-email.php:539
 msgid "Your tickets"
 msgstr ""
 
 #: includes/class-twtk-gateway-paypal.php:188
 #: includes/class-twtk-gateway-paypal.php:242
-#: includes/class-twtk-gateway-stripe.php:195
+#: includes/class-twtk-gateway-square.php:221
+#: includes/class-twtk-gateway-stripe.php:207
 msgid "We could not reach the payment processor. Please try again in a moment."
 msgstr ""
 
@@ -2642,136 +3306,192 @@ msgstr ""
 msgid "The payment processor rejected the saved credentials."
 msgstr ""
 
-#: includes/class-twtk-gateway-paypal.php:345
+#: includes/class-twtk-gateway-paypal.php:340
 msgid "PayPal cannot take payments in this currency."
 msgstr ""
 
-#: includes/class-twtk-gateway-paypal.php:352
-#: includes/class-twtk-gateway-stripe.php:173
+#: includes/class-twtk-gateway-paypal.php:347
+#: includes/class-twtk-gateway-square.php:320
+#: includes/class-twtk-gateway-stripe.php:185
 msgid "Event tickets"
 msgstr ""
 
-#: includes/class-twtk-gateway-paypal.php:366
+#: includes/class-twtk-gateway-paypal.php:361
 msgid "Could not reach PayPal."
 msgstr ""
 
 #. translators: %s: PayPal error code
-#: includes/class-twtk-gateway-paypal.php:386
+#: includes/class-twtk-gateway-paypal.php:381
 #, php-format
 msgid "PayPal refused to create an order (%s)."
 msgstr ""
 
-#: includes/class-twtk-gateway-paypal.php:391
-#: includes/class-twtk-gateway-stripe.php:211
+#: includes/class-twtk-gateway-paypal.php:386
+#: includes/class-twtk-gateway-square.php:346
+#: includes/class-twtk-gateway-stripe.php:223
 msgid "The payment processor rejected this checkout. Please check the amounts or try again later."
 msgstr ""
 
-#: includes/class-twtk-gateway-paypal.php:424
+#: includes/class-twtk-gateway-paypal.php:419
 msgid "This is not a PayPal order."
 msgstr ""
 
-#: includes/class-twtk-gateway-paypal.php:448
+#: includes/class-twtk-gateway-paypal.php:443
 msgid "Could not read the PayPal order."
 msgstr ""
 
-#: includes/class-twtk-gateway-paypal.php:485
+#: includes/class-twtk-gateway-paypal.php:480
 msgid "PayPal is reviewing this payment; waiting for it to clear."
 msgstr ""
 
-#: includes/class-twtk-gateway-paypal.php:489
-#: includes/class-twtk-gateway-paypal.php:545
+#: includes/class-twtk-gateway-paypal.php:484
+#: includes/class-twtk-gateway-paypal.php:540
 msgid "PayPal declined the payment; hold released."
 msgstr ""
 
-#: includes/class-twtk-gateway-paypal.php:501
+#: includes/class-twtk-gateway-paypal.php:496
 msgid "PayPal reported a different amount or currency than the order. Not issuing tickets; review in PayPal."
 msgstr ""
 
-#: includes/class-twtk-gateway-paypal.php:551
+#: includes/class-twtk-gateway-paypal.php:546
 msgid "Could not confirm the PayPal payment yet. It will be checked again automatically."
 msgstr ""
 
-#: includes/class-twtk-gateway-paypal.php:573
+#: includes/class-twtk-gateway-paypal.php:568
 msgid "PayPal is not configured, so the refund could not be sent."
 msgstr ""
 
-#: includes/class-twtk-gateway-paypal.php:576
+#: includes/class-twtk-gateway-paypal.php:571
 msgid "This order has no PayPal payment to refund."
 msgstr ""
 
-#: includes/class-twtk-gateway-paypal.php:595
+#: includes/class-twtk-gateway-paypal.php:590
 msgid "Could not reach PayPal. Nothing was refunded; try again."
 msgstr ""
 
 #. translators: %s: PayPal's error code
-#: includes/class-twtk-gateway-paypal.php:606
+#: includes/class-twtk-gateway-paypal.php:601
 #, php-format
 msgid "PayPal refused the refund: %s"
 msgstr ""
 
-#: includes/class-twtk-gateway-paypal.php:654
+#: includes/class-twtk-gateway-paypal.php:649
 msgid "PayPal webhook ID is not configured."
 msgstr ""
 
-#: includes/class-twtk-gateway-paypal.php:665
-#: includes/class-twtk-gateway-stripe.php:356
+#: includes/class-twtk-gateway-paypal.php:660
+#: includes/class-twtk-gateway-square.php:619
+#: includes/class-twtk-gateway-stripe.php:368
 msgid "Invalid signature."
 msgstr ""
 
-#: includes/class-twtk-gateway-paypal.php:687
-#: includes/class-twtk-gateway-stripe.php:379
+#: includes/class-twtk-gateway-paypal.php:682
+#: includes/class-twtk-gateway-square.php:641
+#: includes/class-twtk-gateway-stripe.php:391
 msgid "Temporary failure; please retry."
 msgstr ""
 
-#: includes/class-twtk-gateway-stripe.php:179
+#: includes/class-twtk-gateway-square.php:314
+msgid "Square cannot take payments in this currency."
+msgstr ""
+
+#: includes/class-twtk-gateway-square.php:325
+msgid "Could not reach Square."
+msgstr ""
+
+#. translators: %s: Square error code
+#: includes/class-twtk-gateway-square.php:341
+#, php-format
+msgid "Square refused to create a payment link (%s)."
+msgstr ""
+
+#: includes/class-twtk-gateway-square.php:419
+msgid "Square is processing this payment; waiting for it to clear."
+msgstr ""
+
+#: includes/class-twtk-gateway-square.php:424
+msgid "A Square payment attempt failed. The buyer can try again until the hold expires."
+msgstr ""
+
+#: includes/class-twtk-gateway-square.php:438
+msgid "Square reported a different amount or currency than the order. Not issuing tickets; review in Square."
+msgstr ""
+
+#: includes/class-twtk-gateway-square.php:483
+msgid "Could not confirm the Square payment yet. It will be checked again automatically."
+msgstr ""
+
+#: includes/class-twtk-gateway-square.php:527
+msgid "Square is not configured, so the refund could not be sent."
+msgstr ""
+
+#: includes/class-twtk-gateway-square.php:530
+msgid "This order has no Square payment to refund."
+msgstr ""
+
+#: includes/class-twtk-gateway-square.php:547
+msgid "Could not reach Square. Nothing was refunded; try again."
+msgstr ""
+
+#. translators: %s: Square's error code
+#: includes/class-twtk-gateway-square.php:559
+#, php-format
+msgid "Square refused the refund: %s"
+msgstr ""
+
+#: includes/class-twtk-gateway-square.php:615
+msgid "Square webhook signature key is not configured."
+msgstr ""
+
+#: includes/class-twtk-gateway-stripe.php:191
 msgid "Nothing to charge."
 msgstr ""
 
-#: includes/class-twtk-gateway-stripe.php:194
+#: includes/class-twtk-gateway-stripe.php:206
 msgid "Could not reach Stripe."
 msgstr ""
 
 #. translators: %s: Stripe error code
-#: includes/class-twtk-gateway-stripe.php:206
+#: includes/class-twtk-gateway-stripe.php:218
 #, php-format
 msgid "Stripe refused to create a checkout session (%s)."
 msgstr ""
 
-#: includes/class-twtk-gateway-stripe.php:254
+#: includes/class-twtk-gateway-stripe.php:266
 msgid "Stripe is not configured, so the refund could not be sent."
 msgstr ""
 
-#: includes/class-twtk-gateway-stripe.php:257
+#: includes/class-twtk-gateway-stripe.php:269
 msgid "This order has no Stripe payment to refund."
 msgstr ""
 
-#: includes/class-twtk-gateway-stripe.php:281
+#: includes/class-twtk-gateway-stripe.php:293
 msgid "Could not reach Stripe. Nothing was refunded; try again."
 msgstr ""
 
 #. translators: %s: Stripe's error message
-#: includes/class-twtk-gateway-stripe.php:291
+#: includes/class-twtk-gateway-stripe.php:303
 #, php-format
 msgid "Stripe refused the refund: %s"
 msgstr ""
 
-#: includes/class-twtk-gateway-stripe.php:351
+#: includes/class-twtk-gateway-stripe.php:363
 msgid "Webhook signing secret is not configured."
 msgstr ""
 
-#: includes/class-twtk-gateway-stripe.php:455
+#: includes/class-twtk-gateway-stripe.php:467
 msgid "Checkout finished; waiting for the payment method to clear."
 msgstr ""
 
-#: includes/class-twtk-gateway-stripe.php:463
+#: includes/class-twtk-gateway-stripe.php:475
 msgid "Stripe reported a different amount or currency than the order. Not issuing tickets; review in Stripe."
 msgstr ""
 
-#: includes/class-twtk-gateway-stripe.php:499
+#: includes/class-twtk-gateway-stripe.php:511
 msgid "Asynchronous payment failed; hold released."
 msgstr ""
 
-#: includes/class-twtk-gateway-stripe.php:500
+#: includes/class-twtk-gateway-stripe.php:512
 msgid "Checkout session expired; hold released."
 msgstr ""
 
@@ -2847,8 +3567,20 @@ msgstr ""
 msgid "Payment arrived after the hold expired; capacity was still available, so the order was honoured."
 msgstr ""
 
-#: includes/class-twtk-orders.php:536
+#: includes/class-twtk-orders.php:543
 msgid "Hold expired; capacity released."
+msgstr ""
+
+#: includes/class-twtk-pdf.php:197
+msgid "Event ticket"
+msgstr ""
+
+#: includes/class-twtk-pdf.php:210
+msgid "Where"
+msgstr ""
+
+#: includes/class-twtk-pdf.php:264
+msgid "Show this code at the door"
 msgstr ""
 
 #. translators: %d: line number
@@ -2869,80 +3601,174 @@ msgstr ""
 msgid "Line %d: invalid date."
 msgstr ""
 
-#: includes/class-twtk-privacy.php:74
+#: includes/class-twtk-privacy.php:49
+#: includes/class-twtk-privacy.php:67
+msgid "PlanIt Event Tickets applications"
+msgstr ""
+
+#: includes/class-twtk-privacy.php:82
 msgid "Ticket purchases"
 msgstr ""
 
-#: includes/class-twtk-privacy.php:75
+#: includes/class-twtk-privacy.php:83
 msgid "When you buy or reserve tickets we store your name, email address and optional phone number, the names and optional email addresses of the people the tickets are for, the answers you give to the registration questions, and a hashed (or, if the site owner chose, raw) IP address."
 msgstr ""
 
-#: includes/class-twtk-privacy.php:76
+#: includes/class-twtk-privacy.php:84
 msgid "If a waiver is shown, we also store the waiver version you accepted, the time, the name you typed and your IP address, as evidence of your agreement."
 msgstr ""
 
-#: includes/class-twtk-privacy.php:77
+#: includes/class-twtk-privacy.php:85
 msgid "Card payments are handled by Stripe. Your card details go directly to Stripe and are never stored on this site. Stripe receives your name, email address and the order amount; see Stripe's privacy policy for how it uses them."
 msgstr ""
 
-#: includes/class-twtk-privacy.php:78
+#: includes/class-twtk-privacy.php:86
 msgid "If you pay with PayPal, you are sent to PayPal to sign in and approve the payment. PayPal receives the order amount and a description of what you are buying, and tells us whether the payment succeeded; see PayPal's privacy statement for how it uses your information."
 msgstr ""
 
-#: includes/class-twtk-privacy.php:79
+#: includes/class-twtk-privacy.php:87
+msgid "If you pay with Square, you are sent to Square's secure checkout page. Square receives the order amount, a description of what you are buying and your email address, and tells us whether the payment succeeded; see Square's privacy policy for how it uses your information."
+msgstr ""
+
+#: includes/class-twtk-privacy.php:88
+msgid "If you apply for a vendor or sponsor space, we store your name, email address, optional phone number, organisation and the message you write, and a hashed IP address, so the organisers can review your application. You can ask us to export or erase them."
+msgstr ""
+
+#: includes/class-twtk-privacy.php:89
 msgid "We keep order and payment records for accounting purposes. If you ask us to erase your personal data, your name, email, phone, answers and waiver identity details are removed, while the amount, currency and payment references are kept. Registration answers may also be deleted automatically a set number of days after the event."
 msgstr ""
 
-#: includes/class-twtk-privacy.php:80
+#: includes/class-twtk-privacy.php:90
 msgid "At the event, staff scan your ticket QR code, which records the time of entry."
 msgstr ""
 
-#: includes/class-twtk-privacy.php:162
+#: includes/class-twtk-privacy.php:172
 msgid "Buyer name"
 msgstr ""
 
-#: includes/class-twtk-privacy.php:166
+#: includes/class-twtk-privacy.php:176
 msgid "Buyer email"
 msgstr ""
 
-#: includes/class-twtk-privacy.php:170
+#: includes/class-twtk-privacy.php:180
 msgid "Buyer phone"
 msgstr ""
 
-#: includes/class-twtk-privacy.php:174
+#: includes/class-twtk-privacy.php:184
 msgid "IP address (hash unless raw storage is on)"
 msgstr ""
 
 #. translators: %s: ticket code
-#: includes/class-twtk-privacy.php:185
+#: includes/class-twtk-privacy.php:195
 #, php-format
 msgid "Ticket %s attendee"
 msgstr ""
 
-#: includes/class-twtk-privacy.php:202
+#: includes/class-twtk-privacy.php:212
 msgid "Waiver accepted"
 msgstr ""
 
 #. translators: 1: waiver title, 2: version, 3: time, 4: typed name
-#: includes/class-twtk-privacy.php:205
+#: includes/class-twtk-privacy.php:215
 #, php-format
 msgid "%1$s (version %2$d) at %3$s UTC, signed as \"%4$s\""
 msgstr ""
 
-#: includes/class-twtk-privacy.php:215
+#: includes/class-twtk-privacy.php:225
 msgid "Ticket orders"
 msgstr ""
 
-#: includes/class-twtk-privacy.php:216
+#: includes/class-twtk-privacy.php:226
 msgid "Tickets bought for or by this person."
 msgstr ""
 
-#: includes/class-twtk-privacy.php:278
+#: includes/class-twtk-privacy.php:288
 msgid "Order amounts and payment references were kept for accounting; the person's identity was removed from them."
 msgstr ""
 
-#: includes/class-twtk-privacy.php:318
+#: includes/class-twtk-privacy.php:317
+msgid "Ticket applications"
+msgstr ""
+
+#: includes/class-twtk-privacy.php:325
+msgid "Requested"
+msgstr ""
+
+#: includes/class-twtk-privacy.php:333
+#: includes/class-twtk-questions.php:35
+#: templates/checkout.php:456
+msgid "Email"
+msgstr ""
+
+#: includes/class-twtk-privacy.php:337
+#: includes/class-twtk-questions.php:36
+#: includes/class-twtk-questions.php:80
+msgid "Phone"
+msgstr ""
+
+#: includes/class-twtk-privacy.php:353
+msgid "Received (UTC)"
+msgstr ""
+
+#: includes/class-twtk-privacy.php:438
 msgid "Personal data erased on request. Amounts and payment references kept."
+msgstr ""
+
+#: includes/class-twtk-promo.php:92
+msgid "The code needs at least 3 letters or numbers."
+msgstr ""
+
+#: includes/class-twtk-promo.php:96
+msgid "That code already exists."
+msgstr ""
+
+#: includes/class-twtk-promo.php:106
+msgid "Enter a percentage between 0.01 and 50."
+msgstr ""
+
+#: includes/class-twtk-promo.php:114
+msgid "Enter a discount amount such as 10.00."
+msgstr ""
+
+#: includes/class-twtk-promo.php:122
+msgid "The minimum order amount is not valid."
+msgstr ""
+
+#: includes/class-twtk-promo.php:130
+msgid "The end date must be after the start date."
+msgstr ""
+
+#: includes/class-twtk-promo.php:178
+#: includes/class-twtk-promo.php:185
+msgid "Could not save the promo code."
+msgstr ""
+
+#: includes/class-twtk-promo.php:250
+msgid "That promo code is not valid."
+msgstr ""
+
+#: includes/class-twtk-promo.php:262
+msgid "That promo code is not active yet."
+msgstr ""
+
+#: includes/class-twtk-promo.php:265
+msgid "That promo code has expired."
+msgstr ""
+
+#. translators: %s: minimum order amount
+#: includes/class-twtk-promo.php:278
+#, php-format
+msgid "That promo code needs an order of at least %s."
+msgstr ""
+
+#: includes/class-twtk-promo.php:287
+msgid "That promo code does not apply to the tickets in your cart."
+msgstr ""
+
+#. translators: %s: amount
+#: includes/class-twtk-promo.php:349
+#, php-format
+msgid "%s off"
 msgstr ""
 
 #: includes/class-twtk-questions.php:33
@@ -2951,15 +3777,6 @@ msgstr ""
 
 #: includes/class-twtk-questions.php:34
 msgid "Long text"
-msgstr ""
-
-#: includes/class-twtk-questions.php:35
-msgid "Email"
-msgstr ""
-
-#: includes/class-twtk-questions.php:36
-#: includes/class-twtk-questions.php:80
-msgid "Phone"
 msgstr ""
 
 #: includes/class-twtk-questions.php:37
@@ -3274,199 +4091,201 @@ msgstr ""
 msgid "Other (explain in the note)"
 msgstr ""
 
-#: includes/class-twtk-refunds.php:167
+#: includes/class-twtk-refunds.php:177
 msgid "Only paid orders can be refunded."
 msgstr ""
 
-#: includes/class-twtk-refunds.php:170
+#: includes/class-twtk-refunds.php:180
 msgid "This order is not waiting for a late-payment refund."
 msgstr ""
 
-#: includes/class-twtk-refunds.php:173
+#: includes/class-twtk-refunds.php:183
 msgid "This order has no payment to refund. Use \"Void tickets\" instead."
 msgstr ""
 
-#: includes/class-twtk-refunds.php:210
+#: includes/class-twtk-refunds.php:220
 msgid "Enter an amount to refund, or choose tickets that cost money."
 msgstr ""
 
 #. translators: %s: formatted maximum refundable amount
-#: includes/class-twtk-refunds.php:217
+#: includes/class-twtk-refunds.php:227
 #, php-format
 msgid "You can refund at most %s on this order."
 msgstr ""
 
-#: includes/class-twtk-refunds.php:244
+#: includes/class-twtk-refunds.php:254
 msgid "Could not record the refund."
 msgstr ""
 
-#: includes/class-twtk-refunds.php:250
+#: includes/class-twtk-refunds.php:260
 msgid "Another refund was recorded at the same moment. Reload the order and check the amount left."
 msgstr ""
 
 #. translators: 1: amount, 2: error message
-#: includes/class-twtk-refunds.php:272
+#: includes/class-twtk-refunds.php:282
 #, php-format
 msgid "Refund of %1$s failed: %2$s"
 msgstr ""
 
 #. translators: 1: amount, 2: reason, 3: number of tickets voided
-#: includes/class-twtk-refunds.php:298
+#: includes/class-twtk-refunds.php:308
 #, php-format
 msgid "Refunded %1$s (%2$s). Tickets voided: %3$d."
 msgstr ""
 
-#: includes/class-twtk-refunds.php:343
+#: includes/class-twtk-refunds.php:353
 msgid "Paid after the hold expired and the seats were gone"
 msgstr ""
 
 #. translators: %d: order number
-#: includes/class-twtk-refunds.php:354
+#: includes/class-twtk-refunds.php:364
 #, php-format
 msgid "[Tickets] ACTION NEEDED: late payment on order #%d could not be refunded"
 msgstr ""
 
-#: includes/class-twtk-refunds.php:358
+#: includes/class-twtk-refunds.php:368
 msgid "A payment arrived after the hold expired and there was no capacity left. The automatic refund failed, so the buyer has paid for tickets that do not exist."
 msgstr ""
 
-#: includes/class-twtk-refunds.php:360
-msgid "Refund this payment in the Stripe dashboard."
+#: includes/class-twtk-refunds.php:370
+msgid "Refund this payment in the payment provider dashboard."
 msgstr ""
 
-#: includes/class-twtk-refunds.php:387
+#: includes/class-twtk-refunds.php:397
 msgid "Only tickets of paid orders can be voided."
 msgstr ""
 
 #. translators: 1: number of tickets, 2: note
-#: includes/class-twtk-refunds.php:396
+#: includes/class-twtk-refunds.php:406
 #, php-format
 msgid "Voided %1$d ticket(s) without a refund. %2$s"
 msgstr ""
 
-#: includes/class-twtk-refunds.php:445
+#: includes/class-twtk-refunds.php:455
 msgid "This refund has already been assigned to tickets."
 msgstr ""
 
 #. translators: 1: amount, 2: tickets voided
-#: includes/class-twtk-refunds.php:453
+#: includes/class-twtk-refunds.php:463
 #, php-format
 msgid "Dashboard refund of %1$s assigned to tickets. Tickets voided: %2$d."
 msgstr ""
 
-#: includes/class-twtk-refunds.php:524
+#: includes/class-twtk-refunds.php:534
 msgid "Refunded in the Stripe dashboard"
 msgstr ""
 
 #. translators: %s: amount
-#: includes/class-twtk-refunds.php:554
+#: includes/class-twtk-refunds.php:564
 #, php-format
 msgid "Fully refunded in the Stripe dashboard (%s). All tickets voided."
 msgstr ""
 
 #. translators: %s: amount
-#: includes/class-twtk-refunds.php:559
+#: includes/class-twtk-refunds.php:569
 #, php-format
 msgid "Stripe dashboard refund of %s received. Choose which tickets it covers on this order."
 msgstr ""
 
 #. translators: %d: order number
-#: includes/class-twtk-refunds.php:576
+#: includes/class-twtk-refunds.php:586
 #, php-format
 msgid "[Tickets] Dashboard refund on order #%d needs tickets assigned"
 msgstr ""
 
 #. translators: %s: amount
-#: includes/class-twtk-refunds.php:582
+#: includes/class-twtk-refunds.php:592
 #, php-format
 msgid "A partial refund of %s was made in Stripe. Open the order and choose which tickets it covers; until then those tickets still work."
 msgstr ""
 
-#: includes/class-twtk-refunds.php:703
-msgid "Refunded in PayPal"
-msgstr ""
-
-#. translators: %s: amount
-#: includes/class-twtk-refunds.php:732
+#. translators: %s: payment provider name (PayPal, Square)
+#: includes/class-twtk-refunds.php:743
 #, php-format
-msgid "Fully refunded in PayPal (%s). All tickets voided."
+msgid "Refunded in %s"
 msgstr ""
 
-#. translators: %s: amount
-#: includes/class-twtk-refunds.php:737
+#. translators: 1: payment provider name, 2: amount
+#: includes/class-twtk-refunds.php:772
 #, php-format
-msgid "PayPal refund of %s received. Choose which tickets it covers on this order."
+msgid "Fully refunded in %1$s (%2$s). All tickets voided."
 msgstr ""
 
-#. translators: %d: order number
-#: includes/class-twtk-refunds.php:755
+#. translators: 1: payment provider name, 2: amount
+#: includes/class-twtk-refunds.php:778
 #, php-format
-msgid "[Tickets] PayPal refund on order #%d needs tickets assigned"
+msgid "%1$s refund of %2$s received. Choose which tickets it covers on this order."
 msgstr ""
 
-#. translators: %s: amount
-#: includes/class-twtk-refunds.php:761
+#. translators: 1: payment provider name, 2: order number
+#: includes/class-twtk-refunds.php:797
 #, php-format
-msgid "A partial refund of %s was made in PayPal. Open the order and choose which tickets it covers; until then those tickets still work."
+msgid "[Tickets] %1$s refund on order #%2$d needs tickets assigned"
 msgstr ""
 
-#: includes/class-twtk-refunds.php:785
-msgid "A dispute was opened on an order that was already fully refunded. Respond in Stripe."
+#. translators: 1: amount, 2: payment provider name
+#: includes/class-twtk-refunds.php:804
+#, php-format
+msgid "A partial refund of %1$s was made in %2$s. Open the order and choose which tickets it covers; until then those tickets still work."
+msgstr ""
+
+#: includes/class-twtk-refunds.php:829
+msgid "A dispute was opened on an order that was already fully refunded. Respond in the payment provider dashboard."
 msgstr ""
 
 #. translators: %d: number of tickets
-#: includes/class-twtk-refunds.php:797
+#: includes/class-twtk-refunds.php:841
 #, php-format
 msgid "Dispute opened. %d ticket(s) disabled until it is resolved."
 msgstr ""
 
 #. translators: %d: order number
-#: includes/class-twtk-refunds.php:812
+#: includes/class-twtk-refunds.php:856
 #, php-format
 msgid "[Tickets] ACTION NEEDED: dispute on order #%d"
 msgstr ""
 
-#: includes/class-twtk-refunds.php:816
+#: includes/class-twtk-refunds.php:860
 msgid "The buyer disputed this payment with their bank. Its tickets have been disabled."
 msgstr ""
 
-#: includes/class-twtk-refunds.php:817
-msgid "Respond with evidence in the Stripe dashboard before the deadline."
+#: includes/class-twtk-refunds.php:861
+msgid "Respond with evidence in the payment provider dashboard before the deadline."
 msgstr ""
 
 #. translators: %d: number of tickets
-#: includes/class-twtk-refunds.php:853
+#: includes/class-twtk-refunds.php:897
 #, php-format
 msgid "Dispute closed in your favour. %d ticket(s) restored."
 msgstr ""
 
 #. translators: %d: order number
-#: includes/class-twtk-refunds.php:863
+#: includes/class-twtk-refunds.php:907
 #, php-format
 msgid "[Tickets] Dispute won on order #%d"
 msgstr ""
 
-#: includes/class-twtk-refunds.php:866
+#: includes/class-twtk-refunds.php:910
 msgid "The tickets are valid again."
 msgstr ""
 
 #. translators: %d: number of tickets
-#: includes/class-twtk-refunds.php:879
+#: includes/class-twtk-refunds.php:923
 #, php-format
 msgid "Dispute lost. %d ticket(s) cancelled and their seats released."
 msgstr ""
 
 #. translators: %d: order number
-#: includes/class-twtk-refunds.php:889
+#: includes/class-twtk-refunds.php:933
 #, php-format
 msgid "[Tickets] Dispute lost on order #%d"
 msgstr ""
 
-#: includes/class-twtk-refunds.php:892
+#: includes/class-twtk-refunds.php:936
 msgid "The funds were returned to the buyer. The tickets stay cancelled."
 msgstr ""
 
-#: includes/class-twtk-refunds.php:1104
+#: includes/class-twtk-refunds.php:1153
 msgid "This payment method cannot be refunded from here. Refund it with the payment provider."
 msgstr ""
 
@@ -3490,7 +4309,7 @@ msgstr ""
 msgid "That entry could not be reversed."
 msgstr ""
 
-#: includes/class-twtk-rest.php:216
+#: includes/class-twtk-rest.php:234
 msgid "Too many requests."
 msgstr ""
 
@@ -3498,12 +4317,28 @@ msgstr ""
 msgid "You cannot check in guests for this event."
 msgstr ""
 
-#: includes/class-twtk-settings.php:335
+#: includes/class-twtk-settings.php:365
+msgid "A percentage must be a number from 0 to 50 with at most two decimals. The previous value was kept."
+msgstr ""
+
+#: includes/class-twtk-settings.php:375
+msgid "The fixed fee must be a plain amount such as 0.30. The previous value was kept."
+msgstr ""
+
+#: includes/class-twtk-settings.php:477
 msgid "The Stripe webhook signing secret must start with whsec_ and contain only letters and numbers. The previous value was kept."
 msgstr ""
 
-#: includes/class-twtk-settings.php:357
+#: includes/class-twtk-settings.php:499
 msgid "The PayPal webhook ID should be letters and numbers only (it is shown next to the webhook in the PayPal developer dashboard). The previous value was kept."
+msgstr ""
+
+#: includes/class-twtk-settings.php:523
+msgid "A Square access token or signature key should be letters, numbers, dashes and underscores only. The previous value was kept."
+msgstr ""
+
+#: includes/class-twtk-settings.php:546
+msgid "A Square location ID should be letters and numbers only (find it in the Square Developer Dashboard under Locations). The previous value was kept."
 msgstr ""
 
 #: includes/class-twtk-ticket-types.php:114
@@ -3522,8 +4357,8 @@ msgstr ""
 msgid "The sale end must be after the sale start."
 msgstr ""
 
-#: includes/class-twtk-ticket-types.php:236
-#: includes/class-twtk-ticket-types.php:258
+#: includes/class-twtk-ticket-types.php:240
+#: includes/class-twtk-ticket-types.php:262
 msgid "Could not save the ticket type."
 msgstr ""
 
@@ -3595,15 +4430,31 @@ msgstr ""
 msgid "Type your full name to sign (optional)"
 msgstr ""
 
-#: public/class-twtk-public.php:140
+#: public/class-twtk-public.php:166
+msgid "That application link is not valid."
+msgstr ""
+
+#: public/class-twtk-public.php:170
+msgid "This application has already been used to pay. Check your email for your tickets."
+msgstr ""
+
+#: public/class-twtk-public.php:174
+msgid "Your application has not been reviewed yet. We will email you when it has."
+msgstr ""
+
+#: public/class-twtk-public.php:178
+msgid "This application is no longer open. Please contact the organiser."
+msgstr ""
+
+#: public/class-twtk-public.php:257
 msgid "Your session expired. Please reload the page and try again."
 msgstr ""
 
-#: public/class-twtk-public.php:275
+#: public/class-twtk-public.php:422
 msgid "Your payment is taking longer than usual to confirm. You do not need to stay on this page: we will email your tickets as soon as the payment clears."
 msgstr ""
 
-#: public/class-twtk-public.php:322
+#: public/class-twtk-public.php:469
 msgid "Open the link in your tickets email to see your order."
 msgstr ""
 
@@ -3611,130 +4462,191 @@ msgstr ""
 msgid "We could not find that order. Check the link in your email."
 msgstr ""
 
-#: templates/checkout.php:46
+#: templates/checkout.php:49
+msgid "Thank you. Your application was sent. Nothing has been charged. We will email you when it has been reviewed."
+msgstr ""
+
+#: templates/checkout.php:59
 msgid "If we found tickets for that email address, we have sent you a link to them."
 msgstr ""
 
-#: templates/checkout.php:72
+#: templates/checkout.php:84
+#: templates/checkout.php:415
+msgid "Continue"
+msgstr ""
+
+#: templates/checkout.php:90
 msgid "Your order"
 msgstr ""
 
-#: templates/checkout.php:92
+#: templates/checkout.php:114
+msgid "Subtotal"
+msgstr ""
+
+#: templates/checkout.php:137
+msgid "Promo code"
+msgstr ""
+
+#: templates/checkout.php:139
+msgid "Apply"
+msgstr ""
+
+#. translators: %s: promo code
+#: templates/checkout.php:148
+#, php-format
+msgid "Code %s applied."
+msgstr ""
+
+#: templates/checkout.php:160
 msgid "Your details"
 msgstr ""
 
-#: templates/checkout.php:94
+#: templates/checkout.php:162
 msgid "Full name"
 msgstr ""
 
-#: templates/checkout.php:98
+#: templates/checkout.php:166
 msgid "Email (we send your tickets here)"
 msgstr ""
 
-#: templates/checkout.php:102
+#: templates/checkout.php:170
+#: templates/checkout.php:460
 msgid "Phone (optional)"
 msgstr ""
 
 #. translators: %s: ticket name
-#: templates/checkout.php:132
+#: templates/checkout.php:200
 #, php-format
 msgid "Who is each %s for?"
 msgstr ""
 
 #. translators: %s: add-on name
-#: templates/checkout.php:133
+#: templates/checkout.php:201
 #, php-format
 msgid "Details for %s"
 msgstr ""
 
 #. translators: %d: ticket number
-#: templates/checkout.php:149
+#: templates/checkout.php:217
 #, php-format
 msgid "Ticket %d"
 msgstr ""
 
 #. translators: 1: add-on name, 2: number
-#: templates/checkout.php:150
+#: templates/checkout.php:218
 #, php-format
 msgid "%1$s %2$d"
 msgstr ""
 
-#: templates/checkout.php:155
+#: templates/checkout.php:223
 msgid "Same as buyer"
 msgstr ""
 
-#: templates/checkout.php:165
+#: templates/checkout.php:233
 msgid "Email (optional, we send them a copy)"
 msgstr ""
 
-#: templates/checkout.php:198
+#: templates/checkout.php:266
 msgid "About your order"
 msgstr ""
 
-#: templates/checkout.php:240
+#: templates/checkout.php:308
+#: templates/checkout.php:472
 msgid "Leave this field empty"
 msgstr ""
 
-#: templates/checkout.php:264
+#: templates/checkout.php:332
 msgid "Reserve free tickets"
 msgstr ""
 
-#: templates/checkout.php:264
+#: templates/checkout.php:332
 msgid "Continue to payment"
 msgstr ""
 
-#: templates/checkout.php:266
+#: templates/checkout.php:335
 msgid "Change tickets"
 msgstr ""
 
 #. translators: %d: minutes the tickets are held
-#: templates/checkout.php:274
+#: templates/checkout.php:344
 #, php-format
 msgid "We hold your tickets for %d minutes while you pay."
 msgstr ""
 
 #. translators: %d: number of tickets left
-#: templates/checkout.php:319
+#: templates/checkout.php:389
 #, php-format
 msgid "Only %d left"
 msgid_plural "Only %d left"
 msgstr[0] ""
 msgstr[1] ""
 
+#: templates/checkout.php:400
+msgid "By application"
+msgstr ""
+
 #. translators: %s: ticket name
-#: templates/checkout.php:331
+#: templates/checkout.php:403
 #, php-format
 msgid "Quantity for %s"
 msgstr ""
 
-#: templates/checkout.php:343
-msgid "Continue"
+#: templates/checkout.php:430
+msgid "Apply for a space"
 msgstr ""
 
-#: templates/checkout.php:348
+#: templates/checkout.php:436
+msgid "Send us a short application. Nothing is charged now. If you are approved, we email you a private link to pay."
+msgstr ""
+
+#: templates/checkout.php:438
+msgid "What are you applying for?"
+msgstr ""
+
+#: templates/checkout.php:448
+msgid "How many?"
+msgstr ""
+
+#: templates/checkout.php:452
+msgid "Your name"
+msgstr ""
+
+#: templates/checkout.php:464
+msgid "Business or organisation (optional)"
+msgstr ""
+
+#: templates/checkout.php:468
+msgid "Tell us about what you plan to offer"
+msgstr ""
+
+#: templates/checkout.php:487
+msgid "Send application"
+msgstr ""
+
+#: templates/checkout.php:493
 msgid "Already bought tickets? Email me my tickets again"
 msgstr ""
 
-#: templates/checkout.php:354
+#: templates/checkout.php:499
 msgid "Email address you used"
 msgstr ""
 
-#: templates/checkout.php:357
+#: templates/checkout.php:502
 msgid "Send link"
 msgstr ""
 
 #. translators: %s: ticket code
-#: templates/email-tickets.php:90
+#: templates/email-tickets.php:101
 #: templates/order-view.php:70
 #, php-format
 msgid "QR code for ticket %s"
 msgstr ""
 
-#: templates/email-tickets.php:99
+#: templates/email-tickets.php:110
 msgid "Show your QR code at the door. You can also open and print your tickets here:"
 msgstr ""
 
-#: templates/email-tickets.php:100
+#: templates/email-tickets.php:111
 msgid "View my tickets"
 msgstr ""
 
@@ -3768,27 +4680,31 @@ msgstr ""
 msgid "Not valid"
 msgstr ""
 
-#: templates/order-view.php:96
+#: templates/order-view.php:107
 msgid "Print tickets"
 msgstr ""
 
-#: templates/order-view.php:99
+#: templates/order-view.php:109
+msgid "Download PDF tickets"
+msgstr ""
+
+#: templates/order-view.php:113
 msgid "Your hold on these tickets expired before payment completed. Please choose your tickets again."
 msgstr ""
 
-#: templates/order-view.php:101
+#: templates/order-view.php:115
 msgid "The payment did not go through, so no tickets were issued. Please try again."
 msgstr ""
 
-#: templates/order-view.php:103
+#: templates/order-view.php:117
 msgid "This order has been refunded."
 msgstr ""
 
-#: templates/order-view.php:105
+#: templates/order-view.php:119
 msgid "This order was cancelled."
 msgstr ""
 
-#: templates/order-view.php:109
+#: templates/order-view.php:123
 msgid "Back to the event"
 msgstr ""
 

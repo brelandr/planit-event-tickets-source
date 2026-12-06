@@ -23,6 +23,15 @@ Filters: `twtk_checkout_allowed`, `twtk_checkout_denied_message`, `twtk_checkout
 `twtk_recipe_before_apply( $recipe, $args )` (last chance to change a recipe before it is applied),
 `twtk_recipe_templates( $templates )` (add or change the built-in event templates).
 
+Added in 0.8.0:
+Actions: `twtk_order_hold_ended( $order_id, $to )` (an unpaid order's hold ended: cancelled, expired or failed),
+`twtk_application_received( $id, $app )`, `twtk_application_approved( $id, $app )`,
+`twtk_application_declined( $id, $app )`, `twtk_application_expired( $id )`.
+Filters: `twtk_adjustments_config( $cfg, $currency )` (fee and tax settings used at checkout),
+`twtk_adjustments_result( $result, $net_minor )` (the computed discount-adjusted `fee`, `tax`, `total`, `tax_included`),
+`twtk_square_pre_request( $pre, $method, $path, $body, $headers )` (answer a Square API call yourself or in tests,
+same shape as the PayPal filter).
+
 Hooks are never removed or renamed; new ones may be added. See SPEC.md section 12 for the
 free/premium core hooks this plugin relies on.
 

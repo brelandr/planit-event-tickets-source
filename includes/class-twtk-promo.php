@@ -5,6 +5,8 @@
  * @package PlanIt_Event_Tickets
  */
 
+// phpcs:disable WordPress.DB.DirectDatabaseQuery, WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- Plugin-owned custom tables; names from $wpdb->prefix, values prepared.
+
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }

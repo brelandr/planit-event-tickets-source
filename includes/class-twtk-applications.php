@@ -5,6 +5,8 @@
  * @package PlanIt_Event_Tickets
  */
 
+// phpcs:disable WordPress.DB.DirectDatabaseQuery, WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- Plugin-owned custom tables; names from $wpdb->prefix, values prepared.
+
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
@@ -463,7 +465,14 @@ class TWTK_Applications {
 		global $wpdb;
 		$app = self::for_order( (int) $order_id );
 		if ( $app ) {
-			$wpdb->update( TWTK_DB::table( 'applications' ), array( 'status' => 'paid', 'updated_gmt' => TWTK_DB::now_gmt() ), array( 'id' => (int) $app['id'] ) );
+			$wpdb->update(
+				TWTK_DB::table( 'applications' ),
+				array(
+					'status'      => 'paid',
+					'updated_gmt' => TWTK_DB::now_gmt(),
+				),
+				array( 'id' => (int) $app['id'] )
+			);
 		}
 	}
 
@@ -477,7 +486,14 @@ class TWTK_Applications {
 		global $wpdb;
 		$app = self::for_order( (int) $order_id );
 		if ( $app && 'ordered' === $app['status'] ) {
-			$wpdb->update( TWTK_DB::table( 'applications' ), array( 'status' => 'lapsed', 'updated_gmt' => TWTK_DB::now_gmt() ), array( 'id' => (int) $app['id'] ) );
+			$wpdb->update(
+				TWTK_DB::table( 'applications' ),
+				array(
+					'status'      => 'lapsed',
+					'updated_gmt' => TWTK_DB::now_gmt(),
+				),
+				array( 'id' => (int) $app['id'] )
+			);
 		}
 	}
 

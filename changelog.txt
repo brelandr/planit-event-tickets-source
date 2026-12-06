@@ -1,5 +1,8 @@
 == Changelog (earlier releases) ==
 
+= 0.7.1 =
+* Fix: Plugin Check — table names are escaped in every query, nonce checks are inline, and intentional direct queries are documented. No change to how tickets, holds or refunds work.
+
 = 0.7.0 =
 * Add: Blocks "Event Tickets" and "Ticket Order", equivalent to the shortcodes. Automatic placement steps aside when the block is used. Filter twtk_block_event_id.
 * Fix: Activating the plugin could stop with a fatal error.
